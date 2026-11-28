@@ -36,15 +36,15 @@
 
 | Role family | Open | New | |
 |:--|--:|--:|:--|
-| [Developer Advocate / DevRel](#developer-advocate--devrel) | **46** | +7 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/devrel-dark.svg">   <img alt="46 roles" src="./.github/assets/bars/devrel-light.svg"> </picture> |
-| [Technical Writing & Documentation](#technical-writing--documentation) | **53** | +3 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/docs-dark.svg">   <img alt="53 roles" src="./.github/assets/bars/docs-light.svg"> </picture> |
-| [Developer Marketing](#developer-marketing) | **107** | +5 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/devmkt-dark.svg">   <img alt="107 roles" src="./.github/assets/bars/devmkt-light.svg"> </picture> |
-| [Product Marketing](#product-marketing) | **274** | +16 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/pmm-dark.svg">   <img alt="274 roles" src="./.github/assets/bars/pmm-light.svg"> </picture> |
-| [Growth & Demand Generation](#growth--demand-generation) | **148** | +13 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/growth-dark.svg">   <img alt="148 roles" src="./.github/assets/bars/growth-light.svg"> </picture> |
-| [Marketing Leadership](#marketing-leadership) | **62** | +8 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/leadership-dark.svg">   <img alt="62 roles" src="./.github/assets/bars/leadership-light.svg"> </picture> |
-| [Community](#community) | **34** | +2 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/community-dark.svg">   <img alt="34 roles" src="./.github/assets/bars/community-light.svg"> </picture> |
-| [Full Stack Marketing](#full-stack-marketing) | **1** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/fullstack-dark.svg">   <img alt="1 roles" src="./.github/assets/bars/fullstack-light.svg"> </picture> |
-| [SEO / GEO / AEO](#seo--geo--aeo) | **36** | +3 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/seo-dark.svg">   <img alt="36 roles" src="./.github/assets/bars/seo-light.svg"> </picture> |
+| [Developer Advocate / DevRel](#developer-advocate--devrel) | **47** | +2 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/devrel-dark.svg">   <img alt="47 roles" src="./.github/assets/bars/devrel-light.svg"> </picture> |
+| [Technical Writing & Documentation](#technical-writing--documentation) | **50** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/docs-dark.svg">   <img alt="50 roles" src="./.github/assets/bars/docs-light.svg"> </picture> |
+| [Developer Marketing](#developer-marketing) | **107** | +4 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/devmkt-dark.svg">   <img alt="107 roles" src="./.github/assets/bars/devmkt-light.svg"> </picture> |
+| [Product Marketing](#product-marketing) | **283** | +19 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/pmm-dark.svg">   <img alt="283 roles" src="./.github/assets/bars/pmm-light.svg"> </picture> |
+| [Growth & Demand Generation](#growth--demand-generation) | **159** | +25 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/growth-dark.svg">   <img alt="159 roles" src="./.github/assets/bars/growth-light.svg"> </picture> |
+| [Marketing Leadership](#marketing-leadership) | **64** | +9 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/leadership-dark.svg">   <img alt="64 roles" src="./.github/assets/bars/leadership-light.svg"> </picture> |
+| [Community](#community) | **35** | +3 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/community-dark.svg">   <img alt="35 roles" src="./.github/assets/bars/community-light.svg"> </picture> |
+| [Full Stack Marketing](#full-stack-marketing) | **2** | +1 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/fullstack-dark.svg">   <img alt="2 roles" src="./.github/assets/bars/fullstack-light.svg"> </picture> |
+| [SEO / GEO / AEO](#seo--geo--aeo) | **32** | +1 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/seo-dark.svg">   <img alt="32 roles" src="./.github/assets/bars/seo-light.svg"> </picture> |
 | [Y Combinator Startups](#y-combinator-startups) | **0** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/yc-dark.svg">   <img alt="0 roles" src="./.github/assets/bars/yc-light.svg"> </picture> |
 
 <sub>Bars share one scale. The darker part of each bar is roles added in the last run.</sub>
@@ -85,33 +85,30 @@ Links go to the company's own posting wherever one exists, not a reposted copy.
 ## Developer Advocate / DevRel
 
 Advocates, evangelists and developer-experience engineers who help developers adopt a product through talks, sample code, content and community feedback.<br>
-<sub><b>46</b> open · <b>7</b> new since the last run · <a href="#browse-by-role">back to top ↑</a></sub>
+<sub><b>47</b> open · <b>2</b> new since the last run · <a href="#browse-by-role">back to top ↑</a></sub>
 
 | Role | Company | Location | |
 |:--|:--|:--|:-:|
-| **Developer Marketing Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Meta | Marbelup, Albany Area | [Apply ↗](https://www.adzuna.com.au/details/5980436908?utm_medium=api&utm_source=1aa7baa7) |
-| **DevRel - Product Advocate** <img src="./.github/assets/new.svg" height="16" alt="new"> | LambdaTest | Remote | [Apply ↗](https://devtooljobs.com/marketing/devrel-product-advocate-lambdatest-73114764) |
-| **Developer Advocate - Network APIs** <img src="./.github/assets/new.svg" height="16" alt="new"> | aduna | US Only | [Apply ↗](https://remoteOK.com/remote-jobs/remote-developer-advocate-network-apis-aduna-1138170) |
-| **Manager, Developer Relations - Open Source** <img src="./.github/assets/new.svg" height="16" alt="new"> | Databricks | Seattle, Washington | [Apply ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8716713002) |
-| **Sr. Developer Advocate, Open Source — Omnigent** <img src="./.github/assets/new.svg" height="16" alt="new"> | Databricks | San Francisco, California | [Apply ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8716187002) |
-| **Senior Director, Developer Relations** <img src="./.github/assets/new.svg" height="16" alt="new"> | Twilio | United States | [Apply ↗](https://www.linkedin.com/jobs/search/?keywords=Senior+Director%2C+Developer+Relations+Twilio&f_TPR=r604800) |
-| **Senior Developer Advocate** <img src="./.github/assets/new.svg" height="16" alt="new"> | Elastic | Ireland | [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8283713&gh_jid=8283713) |
+| **GenAI Developer Marketing Lead for Enterprise & Devs** <img src="./.github/assets/new.svg" height="16" alt="new"> | Meta | Marbelup, Albany Area | [Apply ↗](https://www.adzuna.com.au/details/5981616424?utm_medium=api&utm_source=1aa7baa7) |
+| **Staff Software Engineer - Developer Experience** <img src="./.github/assets/new.svg" height="16" alt="new"> | Addepar1 | New York, NY; Remote, USA | [Apply ↗](https://job-boards.greenhouse.io/addepar1/jobs/8918935002) |
 | **Software Engineer - Developer Experience** | Filevine | United States | [Apply ↗](https://jobs.lever.co/filevine/687fa122-fb59-478c-a844-730254b1420d) |
-
-<details>
-<summary><b>Show 38 more Developer Advocate / DevRel roles</b></summary>
-
-| Role | Company | Location | |
-|:--|:--|:--|:-:|
 | **Principal AI Developer Experience Engineer** | Atomcomputing | Boulder, CO | [Apply ↗](https://jobs.lever.co/atomcomputing/3378aa55-86c5-449f-b3e9-0ebb73d8ee0b) |
 | **Database Developer, Marketing Technologies** | Datalabusa | Germantown, MD | [Apply ↗](https://jobs.lever.co/datalabusa/10b3bbfe-2ce3-4ae3-8384-dcf35736cd70) |
 | **Senior Software Engineer - Developer Experience** | Filevine | United States | [Apply ↗](https://jobs.lever.co/filevine/05857657-b264-4d4c-916c-40751525d5ea) |
 | **Head of Developer Experience (DevEx)** | Bloomon | London | [Apply ↗](https://jobs.lever.co/bloomon/db8c8eeb-05aa-4ee2-8c47-fa960e8dfc33) |
 | **Developer Advocate** | Metabase | Remote-US | [Apply ↗](https://jobs.lever.co/metabase/0559088a-66e6-4cd3-9bfe-3cf03baaaba5) |
+
+<details>
+<summary><b>Show 39 more Developer Advocate / DevRel roles</b></summary>
+
+| Role | Company | Location | |
+|:--|:--|:--|:-:|
 | **Developer Relations** | Logrocket | Boston or NYC | [Apply ↗](https://jobs.lever.co/logrocket/6d7fc949-6d48-4781-a0e4-77b4c48b5be8) |
 | **Senior Developer Success Engineer** | Finch | San Francisco, New York City | [Apply ↗](https://jobs.lever.co/finch/d4c60202-800e-4bf8-b1c3-bf87b5cb472f) |
 | **Developer Relations** | Nibiru | Remote - North America | [Apply ↗](https://jobs.lever.co/nibiru/189b8ceb-5552-4735-8e07-062e48ed1599) |
 | **Developer Success Engineer** | Finch | San Francisco, New York City | [Apply ↗](https://jobs.lever.co/finch/6784cf1d-4a6a-4188-89a4-4b32f4ad67dc) |
+| **DevRel - Product Advocate** | LambdaTest | Remote | [Apply ↗](https://devtooljobs.com/marketing/devrel-product-advocate-lambdatest-73114764) |
+| **Developer Advocate - Network APIs** | aduna | US Only | [Apply ↗](https://remoteOK.com/remote-jobs/remote-developer-advocate-network-apis-aduna-1138170) |
 | **Senior Developer Advocate, OpenTelemetry** | Datadog | California, USA, Remote; Massachusetts… | [Apply ↗](https://careers.datadoghq.com/detail/8418089/?gh_jid=8418089) |
 | **Developer Evangelist** | Twilio | Remote - US | [Apply ↗](https://job-boards.greenhouse.io/twilio/jobs/8396809) |
 | **Developer Experiences Manager** | Vercel | Hybrid - London | [Apply ↗](https://job-boards.greenhouse.io/vercel/jobs/6270483004) |
@@ -120,7 +117,9 @@ Advocates, evangelists and developer-experience engineers who help developers ad
 | **Developer Success Engineer, P2** | Twilio | Remote - US | [Apply ↗](https://job-boards.greenhouse.io/twilio/jobs/8266975) |
 | **Senior Software Engineer, Developer Experience** | Coreweave | Livingston, NJ / New York, NY / Sunnyva… | [Apply ↗](https://coreweave.com/careers/job?4678602006&board=coreweave&gh_jid=4678602006) |
 | **Staff Software Engineer, Developer Experience** | Coreweave | Livingston, NJ / New York, NY / Sunnyva… | [Apply ↗](https://coreweave.com/careers/job?4678600006&board=coreweave&gh_jid=4678600006) |
+| **Manager, Developer Relations - Open Source** | Databricks | Seattle, Washington | [Apply ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8716713002) |
 | **Sr. Developer Advocate, AI and Machine Learning** | Databricks | San Francisco, California | [Apply ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8716192002) |
+| **Sr. Developer Advocate, Open Source — Omnigent** | Databricks | San Francisco, California | [Apply ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8716187002) |
 | **Product Manager - Developer Experience, Bridge** | Stripe | San Francisco Or New York | [Apply ↗](https://stripe.com/jobs/search?gh_jid=8204227) |
 | **Product Manager, Terminal Developer Experiences** | Stripe | San Francisco, Seattle | [Apply ↗](https://stripe.com/jobs/search?gh_jid=7586413) |
 | **Senior Software Engineer, Developer Experience** | Fivetran | Novi Sad, South Bačka, Serbia, EMEA | [Apply ↗](https://www.fivetran.com/careers/job?gh_jid=8041168003) |
@@ -128,6 +127,7 @@ Advocates, evangelists and developer-experience engineers who help developers ad
 | **Software Engineer - Developer Experience** | Figma | San Francisco, CA • New York, NY • Unit… | [Apply ↗](https://boards.greenhouse.io/figma/jobs/5790627004?gh_jid=5790627004) |
 | **Developer Advocate, Lune** | Zenlayer | Diamond Bar, CA | [Apply ↗](https://www.linkedin.com/jobs/search/?keywords=Developer+Advocate%2C+Lune+Zenlayer&f_TPR=r604800) |
 | **Field Product & Developer Evangelist- HQ, Santa Clara** | Agora | Santa Clara, CA | [Apply ↗](https://www.linkedin.com/jobs/search/?keywords=Field+Product+%26+Developer+Evangelist-+HQ%2C+Santa+Clara+Agora&f_TPR=r604800) |
+| **Senior Director, Developer Relations** | Twilio | United States | [Apply ↗](https://www.linkedin.com/jobs/search/?keywords=Senior+Director%2C+Developer+Relations+Twilio&f_TPR=r604800) |
 | **VoidZero Developer Relations Engineer** | Cloudflare | Hybrid | [Apply ↗](https://boards.greenhouse.io/cloudflare/jobs/8190563?gh_jid=8190563) |
 | **Developer Relations, Platform** | Anthropic | San Francisco, CA / New York City, NY | [Apply ↗](https://job-boards.greenhouse.io/anthropic/jobs/5206870008) |
 | **AI Developer Experience Engineer** | Planetscale | Remote US | [Apply ↗](https://job-boards.greenhouse.io/planetscale/jobs/4463390009) |
@@ -137,6 +137,7 @@ Advocates, evangelists and developer-experience engineers who help developers ad
 | **Developer Advocate - Service Management** | Datadog | California, USA, Remote; New York, USA… | [Apply ↗](https://careers.datadoghq.com/detail/8139662/?gh_jid=8139662) |
 | **Developer Advocate - Service Management EMEA** | Datadog | France, Remote; Spain, Remote; The Neth… | [Apply ↗](https://careers.datadoghq.com/detail/8161455/?gh_jid=8161455) |
 | **Senior Developer Advocate - Modern App Development** | Datadog | California, USA, Remote; Nevada, USA, R… | [Apply ↗](https://careers.datadoghq.com/detail/7985840/?gh_jid=7985840) |
+| **Senior Developer Advocate** | Elastic | Ireland | [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8283713&gh_jid=8283713) |
 | **Developer Relations Manager, Claude Platform** | Anthropic | San Francisco, CA / New York City, NY | [Apply ↗](https://job-boards.greenhouse.io/anthropic/jobs/5367562008) |
 | **Senior Software Engineer, AI Developer Experience** | Vanta | Remote | [Apply ↗](https://jobs.ashbyhq.com/vanta/112c82ea-5825-4121-a43f-5e1902bec35c) |
 | **Senior Developer Marketing Manager, Social & Content** | 1password | Remote | [Apply ↗](https://jobs.ashbyhq.com/1password/6d3c1adb-7100-4a28-9f3f-11af3427f71d) |
@@ -148,27 +149,24 @@ Advocates, evangelists and developer-experience engineers who help developers ad
 ## Technical Writing & Documentation
 
 Technical writers, docs engineers and information architects who own documentation, API references and developer guides.<br>
-<sub><b>53</b> open · <b>3</b> new since the last run · <a href="#browse-by-role">back to top ↑</a></sub>
+<sub><b>50</b> open · <a href="#browse-by-role">back to top ↑</a></sub>
 
 | Role | Company | Location | |
 |:--|:--|:--|:-:|
-| **Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Aris Zinc Group | Melbourne, Melbourne Region | [Apply ↗](https://www.adzuna.com.au/details/5980818802?utm_medium=api&utm_source=1aa7baa7) |
-| **Senior Knowledge Content Developer** <img src="./.github/assets/new.svg" height="16" alt="new"> | ADP | Burnaby, Greater Vancouver | [Apply ↗](https://www.adzuna.ca/details/5980690287?utm_medium=api&utm_source=1aa7baa7) |
-| **Content Engineer, Developer Documentation** <img src="./.github/assets/new.svg" height="16" alt="new"> | LiveKit | US Only | [Apply ↗](https://remoteOK.com/remote-jobs/remote-content-engineer-developer-documentation-livekit-1138185) |
 | **Trilingual Technical Writer (FR, UK, DE)** | 360Learning | Paris, Remote | [Apply ↗](https://jobs.lever.co/360learning/41da6f46-5a69-4a16-adc3-dfc31e8fabc5) |
 | **Technical Writer** | Hevodata | Bangalore, India | [Apply ↗](https://jobs.lever.co/hevodata/3f239b8e-6773-456a-8da2-d992b927c65c) |
 | **Business Process Documentation Specialist / SOP Documentation Analyst- R01573286** | Brillio 2 | Edison, New Jersey, United States | [Apply ↗](https://jobs.lever.co/brillio-2/ad47c4e9-b54e-487f-9f71-4e23958ff4de) |
 | **Technical Writer - India** | Jumpcloud | Bangalore, India - Remote | [Apply ↗](https://jobs.lever.co/jumpcloud/7e142e32-874c-4dbe-a8fc-96284503c553) |
 | **Technical Writer & Editor III** | Arsiem | Arlington, VA | [Apply ↗](https://jobs.lever.co/arsiem/e1b1e38e-a3d1-48b3-b14c-26edd1b79375) |
-
-<details>
-<summary><b>Show 45 more Technical Writing & Documentation roles</b></summary>
-
-| Role | Company | Location | |
-|:--|:--|:--|:-:|
 | **Technical Content Engineer** | Pigment | Paris | [Apply ↗](https://jobs.lever.co/pigment/94474b0b-a64a-4816-adb4-73037fcd8b97) |
 | **Senior Technical Writer, Support Documentation** | Fullscript | Ottawa, ON | [Apply ↗](https://jobs.lever.co/fullscript/da672c0a-c946-4a6c-a4ed-97aa7ca9bca0) |
 | **Technical Writer** | Crestoperations | Pineville, Louisiana | [Apply ↗](https://jobs.lever.co/crestoperations/254859cf-7b03-4a09-b0d1-b8d86877ea59) |
+
+<details>
+<summary><b>Show 42 more Technical Writing & Documentation roles</b></summary>
+
+| Role | Company | Location | |
+|:--|:--|:--|:-:|
 | **Technical Content Writer** | Hive | San Francisco | [Apply ↗](https://jobs.lever.co/hive/b45a6b0a-c0e1-4731-bd30-7cc97bea5f3e) |
 | **Quantum Information Architecture Lead** | Dodmg | Malibu, CA | [Apply ↗](https://jobs.lever.co/dodmg/5296e2a5-e652-4877-94dd-5643e7d8a313) |
 | **Technical Content Strategist & Editor** | Educative | Lahore | [Apply ↗](https://jobs.lever.co/educative/811c5d48-607c-4261-a8fc-5bf93d8ef36a) |
@@ -182,11 +180,11 @@ Technical writers, docs engineers and information architects who own documentati
 | **Director, Information Architect** | Cimgroup | Los Angeles, CA | [Apply ↗](https://jobs.lever.co/cimgroup/e4942b3b-d317-4f7d-aaa0-a4e319a7daf6) |
 | **Intelligence Technical Writer** | Cgsfederal | Fort Liberty, NC | [Apply ↗](https://jobs.lever.co/cgsfederal/d24b3907-bf58-4b5a-a035-0195072b8438) |
 | **Technical Editor (TS/SCI Cleared)** | Latitudeinc | Fort Belvoir, VA | [Apply ↗](https://jobs.lever.co/latitudeinc/fc1034da-9392-449a-98f8-c2c9d413d618) |
-| **Technical Content Writer** | Mactores | Mumbai, MH | [Apply ↗](https://jobs.lever.co/mactores/e5bedb87-283a-4e12-8fe0-004499f2514b) |
 | **Senior Technical Content Engineers (Islamabad)** | Educative | Islamabad | [Apply ↗](https://jobs.lever.co/educative/0ee86a3d-2645-4c5e-8c72-6b8f6e68a1d5) |
 | **Technical Writer** | Palantir | New York, NY | [Apply ↗](https://jobs.lever.co/palantir/95a76f41-97a4-4696-ade3-9c5a47a569c7) |
 | **Senior Technical Content Engineers** | Educative | Lahore | [Apply ↗](https://jobs.lever.co/educative/c33cd8ef-043a-47b0-9454-561e6cd17e5c) |
 | **Technical Content Engineer** | Educative | Lahore | [Apply ↗](https://jobs.lever.co/educative/b065fdf1-680f-47e0-ad0f-08b67528ae98) |
+| **Content Engineer, Developer Documentation** | LiveKit | US Only | [Apply ↗](https://remoteOK.com/remote-jobs/remote-content-engineer-developer-documentation-livekit-1138185) |
 | **Manager, Technical Writer** | Mongodb | Bengaluru; Gurugram; Mumbai | [Apply ↗](https://www.mongodb.com/careers/job/?gh_jid=8230883) |
 | **Senior Technical Writer** | Mongodb | Bengaluru; Gurugram; Mumbai | [Apply ↗](https://www.mongodb.com/careers/job/?gh_jid=8231370) |
 | **Technical Author (multiple roles and seniority levels)** | Canonical | Anywhere | [Apply ↗](https://jobicy.com/jobs/149519-technical-author-multiple-roles-and-seniority-levels) |
@@ -208,7 +206,7 @@ Technical writers, docs engineers and information architects who own documentati
 | **Senior Technical Writer** | Red Arch Solutions | Reston, VA | [Apply ↗](https://www.linkedin.com/jobs/search/?keywords=Senior+Technical+Writer+Red+Arch+Solutions&f_TPR=r604800) |
 | **Docs Lead, Platform** | Anthropic | San Francisco, CA / New York City, NY | [Apply ↗](https://job-boards.greenhouse.io/anthropic/jobs/5482310008) |
 | **Technical Writer II** | Bloomreach | Slovakia | [Apply ↗](https://job-boards.greenhouse.io/bloomreach/jobs/8364924) |
-| **Technical Content Lead** | OpsMill | — | [Apply ↗](https://jobs.superpath.co) |
+| **Technical Content Lead·OpsMill** | The Job Search | — | [Apply ↗](https://jobs.superpath.co) |
 | **Technical Content Lead (EA or CPA required)** | Collective | — | [Apply ↗](https://jobs.superpath.co) |
 | **Senior Technical Content Writer** | bunny.net | — | [Apply ↗](https://jobs.superpath.co) |
 
@@ -218,15 +216,15 @@ Technical writers, docs engineers and information architects who own documentati
 ## Developer Marketing
 
 Marketers who reach a technical audience: content, campaigns, lifecycle and growth aimed at developers.<br>
-<sub><b>107</b> open · <b>5</b> new since the last run · <a href="#browse-by-role">back to top ↑</a></sub>
+<sub><b>107</b> open · <b>4</b> new since the last run · <a href="#browse-by-role">back to top ↑</a></sub>
 
 | Role | Company | Location | |
 |:--|:--|:--|:-:|
-| **Social Content Lead / Poppy & Peonies** <img src="./.github/assets/new.svg" height="16" alt="new"> | Bloom | Remote Role | [Apply ↗](https://jobs.lever.co/bloom/4c84ca27-5772-4d9d-814f-0e695e0e88ae) |
-| **EMEA Content Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Michael Page Marketing | Berkshire, South East England | [Apply ↗](https://www.adzuna.co.uk/jobs/land/ad/5980858644?se=3qkw-Hrq8RGQ5dEZ9lkPzg&utm_medium=api&utm_source=1aa7baa7&v=BF3AAF8AC17C12009D7E3A9BBEFF4370E9EA058F) |
-| **Content Marketing Specialist** <img src="./.github/assets/new.svg" height="16" alt="new"> | Ripjar | UK | [Apply ↗](https://www.adzuna.co.uk/jobs/details/5980857365?utm_medium=api&utm_source=1aa7baa7) |
-| **Director, Content Marketing** <img src="./.github/assets/new.svg" height="16" alt="new"> | Fivetran | Denver, Colorado, United States, AMER | [Apply ↗](https://www.fivetran.com/careers/job?gh_jid=8199465003) |
-| **Organic Growth & Content Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Cosuno | — | [Apply ↗](https://www.arbeitnow.com/jobs/companies/cosuno/organic-growth-content-manager-berlin-382785) |
+| **2DayFM Content Director Req 524** <img src="./.github/assets/new.svg" height="16" alt="new"> | Southern Cross Austereo | The Rocks, Sydney | [Apply ↗](https://www.adzuna.com.au/details/5981616285?utm_medium=api&utm_source=1aa7baa7) |
+| **Content Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Morgan McKinley | London, UK | [Apply ↗](https://www.adzuna.co.uk/jobs/land/ad/5981677539?se=6GWjJjvr8RG9S4jfcVf4Cw&utm_medium=api&utm_source=1aa7baa7&v=5BA6A815AB53272726835885B5780E6468FBBEE3) |
+| **Manager, Global Brand Marketing** <img src="./.github/assets/new.svg" height="16" alt="new"> | 2k | Los Angeles, California, United States | [Apply ↗](https://job-boards.greenhouse.io/2k/jobs/8016283003) |
+| **Head of Content** <img src="./.github/assets/new.svg" height="16" alt="new"> | Outmarket AI | Remote | [Apply ↗](https://weworkremotely.com/remote-jobs/outmarket-ai-head-of-content) |
+| **Social Content Lead / Poppy & Peonies** | Bloom | Remote Role | [Apply ↗](https://jobs.lever.co/bloom/4c84ca27-5772-4d9d-814f-0e695e0e88ae) |
 | **Senior Content Marketing & Social Media Specialist** | Olo | New York City, NY | [Apply ↗](https://jobs.lever.co/olo/e26675ad-139d-449b-94a3-99f070c582f4) |
 | **Creative Director** | Luxurypresence | United States | [Apply ↗](https://jobs.lever.co/luxurypresence/7615427e-3bf6-4f45-9464-740633cc66ef) |
 | **Designer, Global Direct Studio** | Arcteryx.Com | North Vancouver, BC (Corporate) | [Apply ↗](https://jobs.lever.co/arcteryx.com/ffb1b908-f79e-4c58-904c-bd51840384ad) |
@@ -248,7 +246,6 @@ Marketers who reach a technical audience: content, campaigns, lifecycle and grow
 | **Multimedia Project Management - Intern** | Extremenetworks | Thornhill, Canada | [Apply ↗](https://jobs.lever.co/extremenetworks/5cb8361e-6415-4fcd-a51c-73c73c7049db) |
 | **Senior Manager, Global Brand Programs** | Arcteryx.Com | North Vancouver, BC (Corporate) | [Apply ↗](https://jobs.lever.co/arcteryx.com/64c82cff-277f-432b-b3ad-4c032306da71) |
 | **Brand Marketing Manager** | Coins | Taguig City, Metro Manila, Philippines | [Apply ↗](https://jobs.lever.co/coins/1f2c9f0f-f820-47f1-8263-86e99d135a41) |
-| **Content Manager, Reverse Mortgage** | Eqbank | Toronto | [Apply ↗](https://jobs.lever.co/eqbank/a6d75eff-2555-4cf2-b36e-c4f0413331ca) |
 | **Brand Marketing Manager** | Nahc | Taipei City, Taiwan | [Apply ↗](https://jobs.lever.co/nahc/bf5c647b-f4be-4dbe-9748-fc079339fa0b) |
 | **Sr. Social Media Manager** | Luxurypresence | New York, NY | [Apply ↗](https://jobs.lever.co/luxurypresence/3393a3e3-6a33-4a97-a668-96c1b899928f) |
 | **Marketing Content & Communication Intern - Shanghai - Oct 2026** | Ekimetrics | Shanghai | [Apply ↗](https://jobs.lever.co/ekimetrics/aeb984e6-7866-48ac-acdc-8609d8ae82ff) |
@@ -268,6 +265,7 @@ Marketers who reach a technical audience: content, campaigns, lifecycle and grow
 | **Senior B2B Content Marketing Manager, Global** | Adyen | Amsterdam | [Apply ↗](https://job-boards.greenhouse.io/adyen/jobs/7895373) |
 | **Briefing Content Strategist** | Stripe | Remote in the US | [Apply ↗](https://stripe.com/jobs/search?gh_jid=8376773) |
 | **Writer, Content Marketing** | Stripe | US Hybrid | [Apply ↗](https://stripe.com/jobs/search?gh_jid=8265686) |
+| **Director, Content Marketing** | Fivetran | Denver, Colorado, United States, AMER | [Apply ↗](https://www.fivetran.com/careers/job?gh_jid=8199465003) |
 | **Content Marketing Manager** | ZeroFox | Baltimore, MD | [Apply ↗](https://www.linkedin.com/jobs/search/?keywords=Content+Marketing+Manager+ZeroFox&f_TPR=r604800) |
 | **Brand and Content Marketing Manager, North America** | Audible | Culver City, CA | [Apply ↗](https://www.linkedin.com/jobs/search/?keywords=Brand+and+Content+Marketing+Manager%2C+North+America+Audible&f_TPR=r604800) |
 | **Brand and Content Manager** | Act | United States | [Apply ↗](https://www.linkedin.com/jobs/search/?keywords=Brand+and+Content+Manager+Act&f_TPR=r604800) |
@@ -278,6 +276,7 @@ Marketers who reach a technical audience: content, campaigns, lifecycle and grow
 | **Developer Marketer - Sales** | PostHog | San Francisco, CA | [Apply ↗](https://jobs.ashbyhq.com/posthog/82ef4227-e7a6-4e59-a128-2b3333951e21) |
 | **Content Marketing Specialist (Founder-Led Content)** | Virayo | Anywhere Remote only | [Apply ↗](https://jobs.exitfive.com/job/2583309-content-marketing-specialist-founder-led-content-virayo) |
 | **Content Leader** | Full-time | — | [Apply ↗](https://jobs.superpath.co) |
+| **Founding Growth Content Lead** | [Stealth Mode Startup] | — | [Apply ↗](https://jobs.superpath.co) |
 | **Content Marketing Manager (f/m/x)** | Tanso | — | [Apply ↗](https://jobs.superpath.co) |
 | **Organic Growth & Content Manager** | Cosuno | — | [Apply ↗](https://jobs.superpath.co) |
 | **Content Marketing Manager** | Square | — | [Apply ↗](https://jobs.superpath.co) |
@@ -333,8 +332,7 @@ Marketers who reach a technical audience: content, campaigns, lifecycle and grow
 | **Content Marketing Lead** | Jitter | — | [Apply ↗](https://jobs.superpath.co) |
 | **Content Lead** | ITRS | — | [Apply ↗](https://jobs.superpath.co) |
 | **Content Marketing Manager** | Ambient.ai | — | [Apply ↗](https://jobs.superpath.co) |
-| **Employee Storytelling & Content Manager** | Zscaler | — | [Apply ↗](https://jobs.superpath.co) |
-| **Content Marketing Manager** | Rydoo | — | [Apply ↗](https://jobs.superpath.co) |
+| **Employee Storytelling & Content Manager·Zscaler** | Superpath © 2026 · Built for content ma… | — | [Apply ↗](https://jobs.superpath.co) |
 
 </details>
 
@@ -342,32 +340,35 @@ Marketers who reach a technical audience: content, campaigns, lifecycle and grow
 ## Product Marketing
 
 Positioning, messaging and launch roles that connect a product to its market and its buyers.<br>
-<sub><b>274</b> open · <b>16</b> new since the last run · <a href="#browse-by-role">back to top ↑</a></sub>
+<sub><b>283</b> open · <b>19</b> new since the last run · <a href="#browse-by-role">back to top ↑</a></sub>
 
 | Role | Company | Location | |
 |:--|:--|:--|:-:|
-| **GTM Strategy and Operations Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Lyrahealth | United States | [Apply ↗](https://jobs.lever.co/lyrahealth/6c499eef-4b2a-474e-b848-abeed767ded2) |
-| **Sr. Product Marketing Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Airslate | Poland | [Apply ↗](https://jobs.lever.co/airslate/77a4539d-285c-4e95-9dd4-dbc87f1eaa87) |
-| **PMM - Lifecycle & GTM** <img src="./.github/assets/new.svg" height="16" alt="new"> | Airslate | Tel Aviv | [Apply ↗](https://jobs.lever.co/airslate/7328749c-056f-439e-8d17-61ec1a846784) |
-| **Product Marketing Executive** <img src="./.github/assets/new.svg" height="16" alt="new"> | Tenzo | Marylebone, North West London | [Apply ↗](https://www.adzuna.co.uk/jobs/details/5980861973?utm_medium=api&utm_source=1aa7baa7) |
-| **Director of Product Marketing, Governance** <img src="./.github/assets/new.svg" height="16" alt="new"> | JFrog | Remote | [Apply ↗](https://devtooljobs.com/marketing/director-of-product-marketing-governance-jfrog-28020654) |
-| **Senior Product Marketing Manager, Corporate Messaging** <img src="./.github/assets/new.svg" height="16" alt="new"> | Okta | Remote | [Apply ↗](https://devtooljobs.com/marketing/senior-product-marketing-manager-corporate-messaging-okta-43461470) |
-| **Product Marketing Manager - Ostro** <img src="./.github/assets/new.svg" height="16" alt="new"> | Veeva Systems | US Only | [Apply ↗](https://remoteOK.com/remote-jobs/remote-product-marketing-manager-ostro-veeva-systems-1138153) |
-| **GTM Recruiter, Contract** <img src="./.github/assets/new.svg" height="16" alt="new"> | Mongodb | United States | [Apply ↗](https://www.mongodb.com/careers/job/?gh_jid=8412006) |
+| **Product Marketing Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Floqast | Los Angeles, California | [Apply ↗](https://jobs.lever.co/floqast/d0cb2dd7-7bd5-4928-824a-aeee6a21d998) |
+| **Product Marketing Manager  (Accounting Experience)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Floqast | Los Angeles, California | [Apply ↗](https://jobs.lever.co/floqast/283ea474-7976-4e87-9782-7ef408e54aab) |
+| **Principal GTM Operations Analyst** <img src="./.github/assets/new.svg" height="16" alt="new"> | Mongodb | Alberta; British Columbia; Manitoba; No… | [Apply ↗](https://www.mongodb.com/careers/job/?gh_jid=8386087) |
+| **GTM Recruiter, Contract** <img src="./.github/assets/new.svg" height="16" alt="new"> | Mongodb | Dublin, Ireland | [Apply ↗](https://www.mongodb.com/careers/job/?gh_jid=8398664) |
+| **Senior Product Marketing Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Launchdarkly | Remote - US | [Apply ↗](https://job-boards.greenhouse.io/launchdarkly/jobs/8215689003) |
+| **GTM Talent Sourcer (Contract)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Databricks | Tokyo, Japan | [Apply ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8937105002) |
+| **Director, Product Marketing** <img src="./.github/assets/new.svg" height="16" alt="new"> | 2k | Los Angeles, California, United States… | [Apply ↗](https://job-boards.greenhouse.io/2k/jobs/8010001003) |
+| **Senior Manager, Global Product Marketing, NBA** <img src="./.github/assets/new.svg" height="16" alt="new"> | 2k | Novato, California, United States | [Apply ↗](https://job-boards.greenhouse.io/2k/jobs/7655923003) |
 
 <details>
-<summary><b>Show 266 more Product Marketing roles</b></summary>
+<summary><b>Show 275 more Product Marketing roles</b></summary>
 
 | Role | Company | Location | |
 |:--|:--|:--|:-:|
-| **Lead, Product Marketing — Decisioning Studio** <img src="./.github/assets/new.svg" height="16" alt="new"> | Braze | Chicago | [Apply ↗](https://job-boards.greenhouse.io/braze/jobs/8170841) |
-| **Senior Product Marketing Manager, Solutions & Services** <img src="./.github/assets/new.svg" height="16" alt="new"> | Braze | New York City | [Apply ↗](https://job-boards.greenhouse.io/braze/jobs/8393048) |
-| **GTM Finance Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Fivetran | Oakland, California, United States, AMER | [Apply ↗](https://www.fivetran.com/careers/job?gh_jid=8037292003) |
-| **Product Marketing Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Bitgo | New York, United States | [Apply ↗](https://job-boards.greenhouse.io/bitgo/jobs/8523889002) |
-| **GTM Intern** <img src="./.github/assets/new.svg" height="16" alt="new"> | Furo | — | [Apply ↗](https://www.arbeitnow.com/jobs/companies/furo/gtm-intern-munich-202377) |
-| **Senior Director, Legal Innovation** <img src="./.github/assets/new.svg" height="16" alt="new"> | Legora | — | [Apply ↗](https://www.arbeitnow.fr/jobs/companies/legora/senior-director-legal-innovation-paris-294399) |
-| **Senior Manager, Go To Market (GTM) Strategy & Planning (15-Month Contract)** <img src="./.github/assets/new.svg" height="16" alt="new"> | 1password | Remote | [Apply ↗](https://jobs.ashbyhq.com/1password/d8094ce5-97a1-4c81-8ea7-72b681adfd1e) |
-| **Product Marketing Manager - Banking & Payments** <img src="./.github/assets/new.svg" height="16" alt="new"> | Mercury | Remote | [Apply ↗](https://weworkremotely.com/remote-jobs/mercury-product-marketing-manager-banking-payments) |
+| **Director, GTM Strategy & Planning** <img src="./.github/assets/new.svg" height="16" alt="new"> | Addepar1 | New York, NY | [Apply ↗](https://job-boards.greenhouse.io/addepar1/jobs/8886178002) |
+| **Head of Product and Solutions Marketing** <img src="./.github/assets/new.svg" height="16" alt="new"> | Addepar1 | Remote, USA | [Apply ↗](https://job-boards.greenhouse.io/addepar1/jobs/8342445002) |
+| **Head of Product Marketing** <img src="./.github/assets/new.svg" height="16" alt="new"> | Outmarket AI | Remote | [Apply ↗](https://weworkremotely.com/remote-jobs/outmarket-ai-head-of-product-marketing) |
+| **GTM AI Engineer** <img src="./.github/assets/new.svg" height="16" alt="new"> | LaunchDarkly | Remote | [Apply ↗](https://weworkremotely.com/remote-jobs/launchdarkly-gtm-ai-engineer) |
+| **Account Executive (m/w/d) – Köln** <img src="./.github/assets/new.svg" height="16" alt="new"> | Jupus | — | [Apply ↗](https://www.arbeitnow.com/jobs/companies/jupus/account-executive-koln-cologne-307292) |
+| **Account Executive (m/w/d)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Jupus | — | [Apply ↗](https://www.arbeitnow.com/jobs/companies/jupus/account-executive-berlin-118874) |
+| **Forward Deployed Engineer (Intern)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Lyceum | — | [Apply ↗](https://www.arbeitnow.com/jobs/companies/lyceum/forward-deployed-engineer-intern-berlin-491734) |
+| **Founding GTM Associate** <img src="./.github/assets/new.svg" height="16" alt="new"> | Condukt | — | [Apply ↗](https://www.arbeitnow.co.uk/jobs/companies/condukt/founding-gtm-associate-london-60899) |
+| **Performance Marketer, Paid Social** <img src="./.github/assets/new.svg" height="16" alt="new"> | Lovable | — | [Apply ↗](https://www.arbeitnow.co.uk/jobs/companies/lovable/performance-marketer-paid-social-london-472630) |
+| **CDD - Product Marketing Director (x/f/m)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Doctolib | — | [Apply ↗](https://www.arbeitnow.fr/jobs/companies/doctolib/cdd-product-marketing-director-levallois-perret-296488) |
+| **Senior Business Development Representative - Netherlands** <img src="./.github/assets/new.svg" height="16" alt="new"> | Mollie | — | [Apply ↗](https://www.arbeitnow.nl/jobs/companies/mollie/senior-business-development-representative-netherlands-amsterdam-223523) |
 | **Account Manager - (Digital Accounts EMEA)** | Cloudinary | Israel | [Apply ↗](https://jobs.lever.co/cloudinary/b82a7907-b582-4f22-9ba0-9a2506a26e15) |
 | **GTM Engineer, Growth** | Loopreturns | Remote | [Apply ↗](https://jobs.lever.co/loopreturns/e0f0018f-774f-468f-8697-ae5ccef04a85) |
 | **Product Marketing Manager** | Protolabs | Amsterdam | [Apply ↗](https://jobs.lever.co/protolabs/0d561bdd-fe3b-4e43-bde8-2643321f945b) |
@@ -380,6 +381,7 @@ Positioning, messaging and launch roles that connect a product to its market and
 | **Product Marketing Manager** | Baselane | Toronto | [Apply ↗](https://jobs.lever.co/baselane/b37ac1a9-618c-4e9d-9f05-307a11aaefab) |
 | **Product Marketing Manager** | Alltrails | Remote | [Apply ↗](https://jobs.lever.co/alltrails/2a9aaa1b-3c32-4855-a7f1-169162167f77) |
 | **Project Management Associate** | Payjoy | Jakarta | [Apply ↗](https://jobs.lever.co/payjoy/a3e7606b-529a-49d3-9345-60e307bc78aa) |
+| **GTM Strategy and Operations Manager** | Lyrahealth | United States | [Apply ↗](https://jobs.lever.co/lyrahealth/6c499eef-4b2a-474e-b848-abeed767ded2) |
 | **Director, Product Marketing** | Artera 2 | Santa Barbara, California | [Apply ↗](https://jobs.lever.co/artera-2/897b841f-7fc0-4f37-9aa5-e7210293c874) |
 | **Director of Product Marketing** | Npowermedicine | Redwood City, CA | [Apply ↗](https://jobs.lever.co/npowermedicine/3a7b8fc0-4d12-4a4c-b614-f62afd160777) |
 | **Senior Product Marketing Manager - GTM** | Malt | Paris | [Apply ↗](https://jobs.lever.co/malt/085f3c13-d135-46c7-9859-adf5ca146797) |
@@ -413,14 +415,15 @@ Positioning, messaging and launch roles that connect a product to its market and
 | **GTM Lead, DACH** | Mistplay | London | [Apply ↗](https://jobs.lever.co/mistplay/412ecfb3-4dd0-4892-96ef-3343a5ca5354) |
 | **Therapy Development Specialist, Northeast Region (VT, ME, MA, NY, NJ, PA, CT)** | Penumbrainc | Your Remote US Home Office | [Apply ↗](https://jobs.lever.co/penumbrainc/8efadfbc-965f-4893-92de-faf9ebcf10b5) |
 | **Product Marketing Manager - Legal Intake & Orchestration - 11926** | Coupa | Hartford, Connecticut, United States | [Apply ↗](https://jobs.lever.co/coupa/38256e29-23ab-4cd0-b776-677ecabb4091) |
+| **Sr. Product Marketing Manager** | Airslate | Poland | [Apply ↗](https://jobs.lever.co/airslate/77a4539d-285c-4e95-9dd4-dbc87f1eaa87) |
 | **Customer Onboarding Specialist** | Circadiahealth | Los Angeles, CA | [Apply ↗](https://jobs.lever.co/circadiahealth/f06516fa-52d5-4f41-9bc8-e13df5ab9583) |
 | **GTM Engineer** | Loadsmart | Chicago | [Apply ↗](https://jobs.lever.co/loadsmart/cb901648-bc3b-4429-b0d8-098769322099) |
 | **Product Marketing Lead - ICX** | Mendix | United States | [Apply ↗](https://jobs.lever.co/mendix/06a61a4a-eb44-451f-9cff-33bc279a2387) |
 | **APAC GTM Director** | Bluebottlecoffee | Shanghai | [Apply ↗](https://jobs.lever.co/bluebottlecoffee/c466542f-77d3-4ae2-a2e8-67cef969edaa) |
-| **Intern - Product Marketing Winter 2027** | Eqbank | Toronto | [Apply ↗](https://jobs.lever.co/eqbank/d2a1c83a-dc7a-4b4f-a159-98b21e6e0616) |
 | **Sr. Solutions Marketing Manager** | Mendix | United States | [Apply ↗](https://jobs.lever.co/mendix/2b3b42e6-52b9-40f7-b5a8-86e0016ba43b) |
 | **Product Marketing Manager - Spain 🇪🇸** | Doctrine | Barcelone | [Apply ↗](https://jobs.lever.co/doctrine/8d3e825d-4490-459d-b565-f1329d938b63) |
 | **Product Marketing Manager (London)** | Merklescience | London | [Apply ↗](https://jobs.lever.co/merklescience/d7139ad8-a40d-4537-a563-8684e5e45fea) |
+| **PMM - Lifecycle & GTM** | Airslate | Tel Aviv | [Apply ↗](https://jobs.lever.co/airslate/7328749c-056f-439e-8d17-61ec1a846784) |
 | **Product Marketing Manager** | Pattern | Brno, Czech Republic | [Apply ↗](https://jobs.lever.co/pattern/9b5eb1be-f337-4e44-87f5-6c17cc63907f) |
 | **Senior Director, GTM Revenue Operations** | Chownow | Remote | [Apply ↗](https://jobs.lever.co/chownow/746e1fc0-8755-4526-bb46-9a2d656e43aa) |
 | **Product Marketing Manager** | Filevine | United States | [Apply ↗](https://jobs.lever.co/filevine/3b369222-6799-44a1-8150-2309f672c16e) |
@@ -471,14 +474,15 @@ Positioning, messaging and launch roles that connect a product to its market and
 | **Sales, Fund Solutions** | Decilegroup | Palo Alto | [Apply ↗](https://jobs.lever.co/decilegroup/b3a06c73-e810-4d5f-afb2-a019bd855cd3) |
 | **Associate - Product Marketing** | Drivetrain | India | [Apply ↗](https://jobs.lever.co/drivetrain/e1d2e2b2-d9a5-40f6-b3c7-fbc75a715608) |
 | **VP Product Marketing** | Hevodata | United States | [Apply ↗](https://jobs.lever.co/hevodata/ec8d8975-d200-4c20-a53c-e095c964230e) |
+| **GTM Forward Deployed Engineer** | Adyen | New York | [Apply ↗](https://job-boards.greenhouse.io/adyen/jobs/7939712) |
+| **Director of Product Marketing, Governance** | JFrog | Remote | [Apply ↗](https://devtooljobs.com/marketing/director-of-product-marketing-governance-jfrog-28020654) |
+| **Senior Product Marketing Manager, Corporate Messaging** | Okta | Remote | [Apply ↗](https://devtooljobs.com/marketing/senior-product-marketing-manager-corporate-messaging-okta-43461470) |
 | **Senior Product Marketing Manager, Governance** | JFrog | Remote | [Apply ↗](https://devtooljobs.com/marketing/senior-product-marketing-manager-governance-jfrog-36627166) |
-| **GTM AI Engineer** | Launchdarkly | Remote - US | [Apply ↗](https://job-boards.greenhouse.io/launchdarkly/jobs/8217232003) |
-| **Principal GTM Operations Analyst** | Mongodb | United States | [Apply ↗](https://www.mongodb.com/careers/job/?gh_jid=8335237) |
+| **Product Marketing Manager - Ostro** | Veeva Systems | US Only | [Apply ↗](https://remoteOK.com/remote-jobs/remote-product-marketing-manager-ostro-veeva-systems-1138153) |
 | **GTM Engineer** | Make | Madrid, Spain | [Apply ↗](https://www.make.com/en/careers-detail?gh_jid=8217022003) |
 | **Manager, GTM Operations** | Mongodb | Gurugram | [Apply ↗](https://www.mongodb.com/careers/job/?gh_jid=8411524) |
 | **Senior Engineer - GTM Tech** | Mongodb | Gurugram | [Apply ↗](https://www.mongodb.com/careers/job/?gh_jid=8094387) |
 | **Staff Technical Program Manager, GTM Tech** | Mongodb | Gurugram | [Apply ↗](https://www.mongodb.com/careers/job/?gh_jid=7493634) |
-| **Senior Product Marketing Manager** | LaunchDarkly | Remote | [Apply ↗](https://devtooljobs.com/marketing/senior-product-marketing-manager-launchdarkly-85366677) |
 | **Principal Product Marketing Manager - AI** | Snowflake | Remote | [Apply ↗](https://devtooljobs.com/marketing/principal-product-marketing-manager-ai-snowflake-82160777) |
 | **Director of Product Marketing, AI Solutions** | Coreweave | New York, NY / Sunnyvale, CA | [Apply ↗](https://coreweave.com/careers/job?4690321006&board=coreweave&gh_jid=4690321006) |
 | **Director, GTM Finance** | Customerio | Americas Remote | [Apply ↗](https://job-boards.greenhouse.io/customerio/jobs/8097481) |
@@ -513,7 +517,8 @@ Positioning, messaging and launch roles that connect a product to its market and
 | **Commercial Counsel, GTM Strategic Alliances** | Anthropic | San Francisco, CA / New York City, NY… | [Apply ↗](https://job-boards.greenhouse.io/anthropic/jobs/5490950008) |
 | **Principal Product Marketing Manager, Competitive** | Gitlab | Remote, Canada; Remote, United States | [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8859224002) |
 | **GTM Recruiter, OpenRouter (Fixed Term)** | Stripe | SF, NYC, CHI, US-Remote | [Apply ↗](https://stripe.com/jobs/search?gh_jid=8404131) |
-| **GTM Engineer** | Adyen | New York | [Apply ↗](https://job-boards.greenhouse.io/adyen/jobs/7939712) |
+| **Lead, Product Marketing — Decisioning Studio** | Braze | Chicago | [Apply ↗](https://job-boards.greenhouse.io/braze/jobs/8170841) |
+| **Senior Product Marketing Manager, Solutions & Services** | Braze | New York City | [Apply ↗](https://job-boards.greenhouse.io/braze/jobs/8393048) |
 | **GTM Systems Manager** | Adyen | Amsterdam | [Apply ↗](https://job-boards.greenhouse.io/adyen/jobs/8281120) |
 | **Senior GTM Operations Manager** | Adyen | San Francisco | [Apply ↗](https://job-boards.greenhouse.io/adyen/jobs/8311024) |
 | **Senior Recruitment Business Partner, Commercial & GTM** | Adyen | San Francisco | [Apply ↗](https://job-boards.greenhouse.io/adyen/jobs/8167431) |
@@ -528,7 +533,6 @@ Positioning, messaging and launch roles that connect a product to its market and
 | **GTM Product Enablement Lead** | Databricks | United States | [Apply ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8824179002) |
 | **GTM Recruiter** | Databricks | Tokyo, Japan | [Apply ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8937106002) |
 | **GTM Strategy Manager** | Databricks | Remote - California; San Francisco, Cal… | [Apply ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8792458002) |
-| **GTM Talent Sourcer (Contract)** | Databricks | Singapore | [Apply ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8546786002) |
 | **Principal Product Marketing Manager, Application Development** | Databricks | West Coast - United States | [Apply ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8487145002) |
 | **Senior Compensation Manager, GTM** | Databricks | United States | [Apply ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8627549002) |
 | **Senior Financial Analyst - Strategic GTM Finance** | Databricks | Mountain View, California; San Francisc… | [Apply ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8414474002) |
@@ -545,6 +549,7 @@ Positioning, messaging and launch roles that connect a product to its market and
 | **Product Marketing Manager, Subscriptions** | Stripe | New York, San Francisco, Seattle, Remote | [Apply ↗](https://stripe.com/jobs/search?gh_jid=8331124) |
 | **Regional Product Marketing Manager, Latin America** | Stripe | Mexico City | [Apply ↗](https://stripe.com/jobs/search?gh_jid=8338354) |
 | **Implementation Specialist, GTM Accelerate** | Stripe | Mexico | [Apply ↗](https://stripe.com/jobs/search?gh_jid=7393071) |
+| **GTM Finance Manager** | Fivetran | Oakland, California, United States, AMER | [Apply ↗](https://www.fivetran.com/careers/job?gh_jid=8037292003) |
 | **Sr. Analyst, FP&A - GTM** | Beyondtrust | Remote United States  / Georgia or East… | [Apply ↗](https://job-boards.greenhouse.io/beyondtrust/jobs/8353510) |
 | **Senior Talent Acquisition Partner (GTM)** | Commercetools | Boston, Massachusetts, United States (H… | [Apply ↗](https://job-boards.greenhouse.io/commercetools/jobs/8027480003) |
 | **Senior Product Marketing Manager, Commerce** | Commercetools | Boston, Massachusetts, United States (H… | [Apply ↗](https://job-boards.greenhouse.io/commercetools/jobs/7819147003) |
@@ -586,6 +591,7 @@ Positioning, messaging and launch roles that connect a product to its market and
 | **Solutions Marketing Manager, Emerging Industries** | Anthropic | San Francisco, CA / New York City, NY | [Apply ↗](https://job-boards.greenhouse.io/anthropic/jobs/5463888008) |
 | **Contracts Manager, GTM** | Anthropic | San Francisco, CA / Seattle, WA | [Apply ↗](https://job-boards.greenhouse.io/anthropic/jobs/5467233008) |
 | **Senior Director of Product Marketing, Observability** | Elastic | United States | [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8037179&gh_jid=8037179) |
+| **Product Marketing Manager** | Bitgo | New York, United States | [Apply ↗](https://job-boards.greenhouse.io/bitgo/jobs/8523889002) |
 | **Product Marketing Manager** | Dataiku | United States, Remote | [Apply ↗](https://job-boards.greenhouse.io/dataiku/jobs/5994506004) |
 | **GTM Strategy & Operations, Frontier** | Anthropic | San Francisco, CA / New York City, NY… | [Apply ↗](https://job-boards.greenhouse.io/anthropic/jobs/5390952008) |
 | **Senior Product Marketing Manager (Logs)** | Newrelic | New York City, New York, USA | [Apply ↗](https://job-boards.greenhouse.io/newrelic/jobs/5429208008) |
@@ -626,6 +632,7 @@ Positioning, messaging and launch roles that connect a product to its market and
 | **Staff GTM Engineer** | 1password | Remote | [Apply ↗](https://jobs.ashbyhq.com/1password/791905f6-85b1-4da5-8f0e-6a84ca11c990) |
 | **Senior Staff GTM Communications Manager** | 1password | Remote | [Apply ↗](https://jobs.ashbyhq.com/1password/6dd97f24-9dcd-45dc-8d00-dfeff5971453) |
 | **Senior GTM Program Manager** | 1password | Remote | [Apply ↗](https://jobs.ashbyhq.com/1password/89f1ecd1-0bcd-4cbf-aaf9-337e0c0568e1) |
+| **Senior Manager, Go To Market (GTM) Strategy & Planning (15-Month Contract)** | 1password | Remote | [Apply ↗](https://jobs.ashbyhq.com/1password/d8094ce5-97a1-4c81-8ea7-72b681adfd1e) |
 
 </details>
 
@@ -633,29 +640,42 @@ Positioning, messaging and launch roles that connect a product to its market and
 ## Growth & Demand Generation
 
 Roles that own acquisition, demand generation and pipeline, from growth leads to directors.<br>
-<sub><b>148</b> open · <b>13</b> new since the last run · <a href="#browse-by-role">back to top ↑</a></sub>
+<sub><b>159</b> open · <b>25</b> new since the last run · <a href="#browse-by-role">back to top ↑</a></sub>
 
 | Role | Company | Location | |
 |:--|:--|:--|:-:|
-| **Senior Private Client Growth Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Farfetch | AE Dubai, United Arab Emirates | [Apply ↗](https://jobs.lever.co/farfetch/31fd61e9-77f1-4516-88e7-3dc3a7c5ef0c) |
-| **Senior Growth Lead** <img src="./.github/assets/new.svg" height="16" alt="new"> | Blablacar | São Paulo, Brazil | [Apply ↗](https://jobs.lever.co/blablacar/1d8cd0ab-99f0-4ba2-8c22-6c25f9f202cb) |
-| **B2B Demand Generation Leader** <img src="./.github/assets/new.svg" height="16" alt="new"> | Airslate | United States | [Apply ↗](https://jobs.lever.co/airslate/9a4add3b-1bbc-453d-94da-502113da3c53) |
-| **AI Legal Growth Strategist – Large & Mid-Law (ANZ)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Relx Plc | The Rocks, Sydney | [Apply ↗](https://www.adzuna.com.au/details/5980437333?utm_medium=api&utm_source=1aa7baa7) |
-| **Performance Marketing Executive** <img src="./.github/assets/new.svg" height="16" alt="new"> | Succeed Recruitment Solutions | Higher Ferry, Chester | [Apply ↗](https://www.adzuna.co.uk/jobs/details/5980860294?utm_medium=api&utm_source=1aa7baa7) |
-| **Growth and Marketing Lead** <img src="./.github/assets/new.svg" height="16" alt="new"> | Neo Group | UK | [Apply ↗](https://www.adzuna.co.uk/jobs/details/5980857321?utm_medium=api&utm_source=1aa7baa7) |
-| **CRM & Customer Growth Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Scenic Tours Europe Ag | Vancouver, Greater Vancouver | [Apply ↗](https://www.adzuna.ca/details/5980821694?utm_medium=api&utm_source=1aa7baa7) |
-| **Director, Demand Generation** <img src="./.github/assets/new.svg" height="16" alt="new"> | ClickUp | US Only | [Apply ↗](https://remoteOK.com/remote-jobs/remote-director-demand-generation-clickup-1138192) |
+| **Growth Marketer, AI-Native** <img src="./.github/assets/new.svg" height="16" alt="new"> | Provectus | New York, New York | [Apply ↗](https://jobs.lever.co/provectus/74ecef43-3ef6-4c8b-8f98-de805a467161) |
+| **Head of Growth and Strategy** <img src="./.github/assets/new.svg" height="16" alt="new"> | 253 Nationwide News Pty Ltd | Geebung, Brisbane | [Apply ↗](https://www.adzuna.com.au/details/5981616255?utm_medium=api&utm_source=1aa7baa7) |
+| **BU Director, Vascular & Cardiology — Growth Leader** <img src="./.github/assets/new.svg" height="16" alt="new"> | Heng & Hurst | The Rocks, Sydney | [Apply ↗](https://www.adzuna.com.au/details/5981616202?utm_medium=api&utm_source=1aa7baa7) |
+| **Head of Performance Marketing** <img src="./.github/assets/new.svg" height="16" alt="new"> | Jobgether | Leigh Creek, Moorabool Area | [Apply ↗](https://www.adzuna.com.au/details/5981615605?utm_medium=api&utm_source=1aa7baa7) |
+| **Head of Performance Marketing** <img src="./.github/assets/new.svg" height="16" alt="new"> | OnCommerce | Bournemouth, Dorset | [Apply ↗](https://www.adzuna.co.uk/jobs/details/5981669732?utm_medium=api&utm_source=1aa7baa7) |
+| **Senior Performance Marketing and Growth Contractor** <img src="./.github/assets/new.svg" height="16" alt="new"> | OnCommerce | UK | [Apply ↗](https://www.adzuna.co.uk/jobs/details/5981669733?utm_medium=api&utm_source=1aa7baa7) |
+| **Sr. Manager of Lifecycle Marketing** <img src="./.github/assets/new.svg" height="16" alt="new"> | Leaf Home | US | [Apply ↗](https://www.adzuna.com/details/5981850012?utm_medium=api&utm_source=1aa7baa7) |
+| **Lifecycle Marketing Manager, Google Gemini** <img src="./.github/assets/new.svg" height="16" alt="new"> | Google | Mountain View, Santa Clara County | [Apply ↗](https://www.adzuna.com/land/ad/5981848279?se=5CcgIzvr8RGfX-H5peBCAQ&utm_medium=api&utm_source=1aa7baa7&v=91BE2CB517C77A65EC68BFCC0C7CFD521A6725A5) |
 
 <details>
-<summary><b>Show 140 more Growth & Demand Generation roles</b></summary>
+<summary><b>Show 151 more Growth & Demand Generation roles</b></summary>
 
 | Role | Company | Location | |
 |:--|:--|:--|:-:|
-| **Growth Marketing Lead** <img src="./.github/assets/new.svg" height="16" alt="new"> | Mongodb | United States | [Apply ↗](https://www.mongodb.com/careers/job/?gh_jid=8371294) |
-| **Growth Marketing Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Mongodb | United States | [Apply ↗](https://www.mongodb.com/careers/job/?gh_jid=8265960) |
-| **Enterprise Demand Generation Lead, North America** <img src="./.github/assets/new.svg" height="16" alt="new"> | Fivetran | Oakland, California, United States | [Apply ↗](https://www.fivetran.com/careers/job?gh_jid=8198244003) |
-| **Lifecycle Marketing Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Fivetran | USA - New York (dbt) | [Apply ↗](https://www.fivetran.com/careers/job?gh_jid=8198264003) |
-| **Growth Product Manager, HTS Media** <img src="./.github/assets/new.svg" height="16" alt="new"> | Hopper | Remote | [Apply ↗](https://weworkremotely.com/remote-jobs/hopper-growth-product-manager-hts-media) |
+| **Lifecycle Marketing Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Silk & Snow | Toronto, Ontario | [Apply ↗](https://www.adzuna.ca/details/5981756274?utm_medium=api&utm_source=1aa7baa7) |
+| **Senior Director, Growth Marketing** <img src="./.github/assets/new.svg" height="16" alt="new"> | Datadog | New York, New York, USA; San Francisco… | [Apply ↗](https://careers.datadoghq.com/detail/8416965/?gh_jid=8416965) |
+| **Senior Growth Marketing Manager (Paid Media) - Self Service Cloud** <img src="./.github/assets/new.svg" height="16" alt="new"> | Elastic | United States | [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8416659&gh_jid=8416659) |
+| **Growth Marketing Lead** <img src="./.github/assets/new.svg" height="16" alt="new"> | Mongodb | Dublin, Ireland | [Apply ↗](https://www.mongodb.com/careers/job/?gh_jid=8375342) |
+| **Growth Marketing Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Mongodb | Toronto | [Apply ↗](https://www.mongodb.com/careers/job/?gh_jid=8265973) |
+| **Growth Lead Special Activities** <img src="./.github/assets/new.svg" height="16" alt="new"> | Accenturefederalservices | Arlington, VA | [Apply ↗](https://boards.greenhouse.io/accenturefederalservices/jobs/4706512006?gh_jid=4706512006) |
+| **Military Growth and Strategy Lead** <img src="./.github/assets/new.svg" height="16" alt="new"> | Accenturefederalservices | Tampa, FL | [Apply ↗](https://boards.greenhouse.io/accenturefederalservices/jobs/4721287006?gh_jid=4721287006) |
+| **Senior Manager, Performance Marketing** <img src="./.github/assets/new.svg" height="16" alt="new"> | Pagerduty | Atlanta; San Francisco | [Apply ↗](https://job-boards.greenhouse.io/pagerduty/jobs/6253607004) |
+| **Digital Marketing (Paid Performance Marketing/Biddable) - Specialist** <img src="./.github/assets/new.svg" height="16" alt="new"> | Acommerce | Bangkok, Thailand | [Apply ↗](https://job-boards.greenhouse.io/acommerce/jobs/5399315) |
+| **Commercial Lifecycle Marketing** <img src="./.github/assets/new.svg" height="16" alt="new"> | Pagerduty | San Francisco | [Apply ↗](https://job-boards.greenhouse.io/pagerduty/jobs/6217165004) |
+| **Lead - Paid Performance Marketing (Digital Marketing)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Acommerce | Bangkok, Thailand | [Apply ↗](https://job-boards.greenhouse.io/acommerce/jobs/6480264) |
+| **Director, Head of Demand Generation** <img src="./.github/assets/new.svg" height="16" alt="new"> | Addepar1 | New York, NY | [Apply ↗](https://job-boards.greenhouse.io/addepar1/jobs/8544342002) |
+| **Growth Marketing Manager - SFOs** <img src="./.github/assets/new.svg" height="16" alt="new"> | Addepar1 | Remote, USA | [Apply ↗](https://job-boards.greenhouse.io/addepar1/jobs/8593067002) |
+| **Head of Growth** <img src="./.github/assets/new.svg" height="16" alt="new"> | Outmarket AI | Remote | [Apply ↗](https://weworkremotely.com/remote-jobs/outmarket-ai-head-of-growth) |
+| **Growth Manager - AI Online Marketing (m/w/d) für Tax SaaS Startup** <img src="./.github/assets/new.svg" height="16" alt="new"> | Boring.legal GmbH | — | [Apply ↗](https://www.arbeitnow.com/jobs/companies/boringlegal-gmbh/growth-manager-ai-online-marketing-fur-tax-saas-startup-berlin-390188) |
+| **Commercial Growth Lead (German-speaking)** <img src="./.github/assets/new.svg" height="16" alt="new"> | The Global Talent Co. | — | [Apply ↗](https://www.arbeitnow.com/jobs/companies/the-global-talent-co/commercial-growth-lead-german-speaking-berlin-122771) |
+| **Growth Marketing Project Manager / Consultant (German required)** <img src="./.github/assets/new.svg" height="16" alt="new"> | what. AG | — | [Apply ↗](https://www.arbeitnow.ch/jobs/companies/what-ag/growth-marketing-project-manager-consultant-german-required-zurich-393176) |
+| **Senior Private Client Growth Manager** | Farfetch | AE Dubai, United Arab Emirates | [Apply ↗](https://jobs.lever.co/farfetch/31fd61e9-77f1-4516-88e7-3dc3a7c5ef0c) |
 | **Growth Marketing Manager** | Myob 2 | Melbourne, Australia | [Apply ↗](https://jobs.lever.co/myob-2/43c444de-fdb0-4113-9126-92b72d8783d6) |
 | **Performance Marketing Manager** | Emma Sleep | Frankfurt | [Apply ↗](https://jobs.lever.co/emma-sleep/495c2355-2efb-445d-b74a-7a1142bbf941) |
 | **Analista Sr. Projetos Growth** | Despegar | Alphaville | [Apply ↗](https://jobs.lever.co/despegar/7e5d2f06-1db9-48f2-a505-b1a01e5df659) |
@@ -681,6 +701,7 @@ Roles that own acquisition, demand generation and pipeline, from growth leads to
 | **Email & Lifecycle Marketing Manager** | Filevine | United States | [Apply ↗](https://jobs.lever.co/filevine/46191be0-fda4-493a-ae55-115f35699966) |
 | **Senior Growth Marketing Manager (Ecommerce)** | Fullscript | Toronto, ON | [Apply ↗](https://jobs.lever.co/fullscript/a8a911d6-d890-402c-a75e-940d9ccfdc41) |
 | **Growth Operations Engineer** | Peerspace | United States | [Apply ↗](https://jobs.lever.co/peerspace/b70c8d85-43ef-41b1-bf19-09b0d522e2d9) |
+| **Senior Growth Lead** | Blablacar | São Paulo, Brazil | [Apply ↗](https://jobs.lever.co/blablacar/1d8cd0ab-99f0-4ba2-8c22-6c25f9f202cb) |
 | **Brand Lead / Growth Marketing Lead / Revit** | Belkins | Macedonia | [Apply ↗](https://jobs.lever.co/belkins/121416b0-eb1f-43fe-b0e7-cff8cd62efdb) |
 | **Senior User Acquisition Manager, Japan Market** | Mistplay | Seoul | [Apply ↗](https://jobs.lever.co/mistplay/ee2483d7-c5fa-419a-9704-9e663b9aff5c) |
 | **Senior Paid Search Manager** | Emma Sleep | Manila | [Apply ↗](https://jobs.lever.co/emma-sleep/fbd7fc3f-54b7-4d97-bba6-2075987bb57c) |
@@ -690,7 +711,6 @@ Roles that own acquisition, demand generation and pipeline, from growth leads to
 | **Director, ABM & Growth** | Cents | New York, NY | [Apply ↗](https://jobs.lever.co/cents/5a540d1c-e96a-4a87-a524-91027a7d1a49) |
 | **Sr. Lifecycle Marketing Specialist** | Prosper | San Francisco Bay Area | [Apply ↗](https://jobs.lever.co/prosper/5bb4d12a-ffc4-4f96-b673-a77e09aa1129) |
 | **Performance Marketing Intern** | Emma Sleep | Lisbon | [Apply ↗](https://jobs.lever.co/emma-sleep/6c8ef2cf-b418-4534-ac4e-a2dd7651e027) |
-| **Provider Growth Manager** | Bighealth | Remote - US | [Apply ↗](https://jobs.lever.co/bighealth/75f1ae1e-fc94-4ca3-bd6c-accdbc352c24) |
 | **Director, Growth Marketing** | Openx | US - Remote | [Apply ↗](https://jobs.lever.co/openx/665827b5-57d5-4c51-8c68-38cbfc9d1a28) |
 | **Loyalty & Customer Growth Manager** | Farfetch | UK London, United Kingdom | [Apply ↗](https://jobs.lever.co/farfetch/881837e3-557e-4bab-b530-84244250fd78) |
 | **Growth Marketing Lead** | Hive | San Francisco | [Apply ↗](https://jobs.lever.co/hive/b39022b8-15bc-4a82-bb49-bc7b7ad6a6b2) |
@@ -706,9 +726,9 @@ Roles that own acquisition, demand generation and pipeline, from growth leads to
 | **Demand Generation Manager** | Macquarietechnologygroup | Sydney, NSW 2000 | [Apply ↗](https://jobs.lever.co/macquarietechnologygroup/75562216-ed57-4cad-9a12-e3ea7f8a5d6d) |
 | **Demand Generation Manager** | Artera 2 | Santa Barbara, California | [Apply ↗](https://jobs.lever.co/artera-2/e67156f3-5d47-4470-9040-bc34896f71bd) |
 | **Growth Marketing Media Strategist (On-Site)** | Integrabeauty | Dania Beach, Florida | [Apply ↗](https://jobs.lever.co/integrabeauty/b160de48-f5ac-4a6b-b11a-6445d793ce1b) |
+| **B2B Demand Generation Leader** | Airslate | United States | [Apply ↗](https://jobs.lever.co/airslate/9a4add3b-1bbc-453d-94da-502113da3c53) |
 | **B2B SaaS Growth Leader** | Getwingapp | APAC | [Apply ↗](https://jobs.lever.co/getwingapp/2d8798ac-4aaf-4fcb-ac6e-82df5f95151f) |
 | **Senior Performance Marketing Team Lead, TV and DTV** | Emma Sleep | Lisbon | [Apply ↗](https://jobs.lever.co/emma-sleep/55908fcc-6e48-4b62-bfc0-83cc137cc375) |
-| **Growth Marketer, AI-Native** | Provectus | New York, New York | [Apply ↗](https://jobs.lever.co/provectus/415cadc5-0321-48c7-8ab7-40b9f2428837) |
 | **Senior Director, Demand Generation & ABM** | Pattern | Lehi, UT, US | [Apply ↗](https://jobs.lever.co/pattern/1b7ad516-a6b5-4d3f-82a2-6d412977a32d) |
 | **Growth Marketing International** | Doctrine | Paris | [Apply ↗](https://jobs.lever.co/doctrine/63673611-cfba-42a8-abc5-5f76f3438450) |
 | **Vice President, Growth** | Biointellisense | United States | [Apply ↗](https://jobs.lever.co/biointellisense/a4cfd56c-fa82-44da-b2a2-5ae3d69b03dc) |
@@ -749,19 +769,15 @@ Roles that own acquisition, demand generation and pipeline, from growth leads to
 | **3D Artist, Performance Marketing** | Peakgames | Full-time | [Apply ↗](https://jobs.lever.co/peakgames/c945b530-7618-4bf8-be06-5dd3113c19b0) |
 | **Motion Designer, Performance Marketing** | Peakgames | Full-time | [Apply ↗](https://jobs.lever.co/peakgames/37c28cea-6d9f-445d-9ac7-af56bfe8bd58) |
 | **Motion Designer, Performance Marketing (New Grad)** | Peakgames | Full-time | [Apply ↗](https://jobs.lever.co/peakgames/0ff09d63-2995-4929-a872-937bd6b38799) |
-| **Senior Director, Growth Marketing** | Datadog | Remote | [Apply ↗](https://devtooljobs.com/marketing/senior-director-growth-marketing-datadog-94726586) |
-| **Senior Growth Marketing Manager (Paid Media) - Self Service Cloud** | Elastic | Remote | [Apply ↗](https://devtooljobs.com/marketing/senior-growth-marketing-manager-paid-media-self-service-cloud-elastic-85387268) |
+| **Director, Demand Generation** | ClickUp | US Only | [Apply ↗](https://remoteOK.com/remote-jobs/remote-director-demand-generation-clickup-1138192) |
 | **Startup Lifecycle Marketing Lead** | Mongodb | Atlanta; Austin; Boston; Chicago; Denve… | [Apply ↗](https://www.mongodb.com/careers/job/?gh_jid=8367103) |
 | **Lifecycle Marketing Manager** | Lifeforce | US Only | [Apply ↗](https://remoteOK.com/remote-jobs/remote-lifecycle-marketing-manager-lifeforce-1138144) |
 | **Senior Manager, Lifecycle Marketing** | Dataiku | United States, Remote | [Apply ↗](https://job-boards.greenhouse.io/dataiku/jobs/6193182004) |
 | **Growth Marketing Manager (Demand Generation & Account Based Marketing)** | SmartBear | Remote | [Apply ↗](https://devtooljobs.com/marketing/growth-marketing-manager-demand-generation-account-based-marketing-smartbear-54910477) |
-| **Senior Manager, Performance Marketing** | PagerDuty | Remote | [Apply ↗](https://devtooljobs.com/marketing/senior-manager-performance-marketing-pagerduty-60813488) |
-| **Commercial Lifecycle Marketing** | PagerDuty | Remote | [Apply ↗](https://devtooljobs.com/marketing/commercial-lifecycle-marketing-pagerduty-52103159) |
 | **Demand Generation Manager (Paid Media)** | Telnyx | Remote | [Apply ↗](https://devtooljobs.com/marketing/demand-generation-manager-paid-media-telnyx-22962663) |
 | **Growth Marketing Intern (Summer 2027)** | Together AI | Remote | [Apply ↗](https://devtooljobs.com/marketing/growth-marketing-intern-summer-2027-together-ai-60975814) |
 | **Senior Web & Inbound Growth Manager** | Together AI | Remote | [Apply ↗](https://devtooljobs.com/marketing/senior-web-inbound-growth-manager-together-ai-58327769) |
 | **Growth Marketing, Director** | Sysdig | Remote | [Apply ↗](https://devtooljobs.com/marketing/growth-marketing-director-sysdig-79188795) |
-| **Growth Marketing Manager, Cloud Native (Talent Pool)** | Percona | Remote | [Apply ↗](https://devtooljobs.com/marketing/growth-marketing-manager-cloud-native-talent-pool-percona-54747983) |
 | **Lead, Community Growth Marketing Manager** | Gitlab | Remote, Canada; Remote, United States | [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8931179002) |
 | **Head of Demand Generation, North America** | Adyen | New York; San Francisco | [Apply ↗](https://job-boards.greenhouse.io/adyen/jobs/8265553) |
 | **Enterprise Growth Marketing Lead, EMEA** | Fivetran | London, England, United Kingdom | [Apply ↗](https://www.fivetran.com/careers/job?gh_jid=8200480003) |
@@ -770,6 +786,8 @@ Roles that own acquisition, demand generation and pipeline, from growth leads to
 | **Demand Generation Manager, Startups, APAC** | Stripe | Singapore | [Apply ↗](https://stripe.com/jobs/search?gh_jid=8334550) |
 | **Growth Marketing Manager, Greater China** | Stripe | Singapore | [Apply ↗](https://stripe.com/jobs/search?gh_jid=8078168) |
 | **Enterprise Demand Generation Lead,  North America** | Fivetran | USA - New York (dbt) | [Apply ↗](https://www.fivetran.com/careers/job?gh_jid=8202850003) |
+| **Enterprise Demand Generation Lead, North America** | Fivetran | Oakland, California, United States | [Apply ↗](https://www.fivetran.com/careers/job?gh_jid=8198244003) |
+| **Lifecycle Marketing Manager** | Fivetran | USA - New York (dbt) | [Apply ↗](https://www.fivetran.com/careers/job?gh_jid=8198264003) |
 | **Organic Growth Lead (SEO/GEO)** | GC AI | California, United States | [Apply ↗](https://www.linkedin.com/jobs/search/?keywords=Organic+Growth+Lead+%28SEO%2FGEO%29+GC+AI&f_TPR=r604800) |
 | **Senior Growth Marketing Manager, Lifecycle** | Ethoslife | Remote US | [Apply ↗](https://job-boards.greenhouse.io/ethoslife/jobs/8581438002) |
 | **Performance Marketing Manager** | Vercel | Hybrid - San Francisco, New York City… | [Apply ↗](https://job-boards.greenhouse.io/vercel/jobs/6011904004) |
@@ -798,34 +816,35 @@ Roles that own acquisition, demand generation and pipeline, from growth leads to
 ## Marketing Leadership
 
 Senior leadership that runs the marketing function: VP, CMO, director and head-of roles.<br>
-<sub><b>62</b> open · <b>8</b> new since the last run · <a href="#browse-by-role">back to top ↑</a></sub>
+<sub><b>64</b> open · <b>9</b> new since the last run · <a href="#browse-by-role">back to top ↑</a></sub>
 
 | Role | Company | Location | |
 |:--|:--|:--|:-:|
-| **Engagement Marketing Lead** <img src="./.github/assets/new.svg" height="16" alt="new"> | Lyrahealth | United States | [Apply ↗](https://jobs.lever.co/lyrahealth/87026dd3-68d6-4ad7-9857-5f13d9f6294a) |
-| **Global Brand & Marketing Lead** <img src="./.github/assets/new.svg" height="16" alt="new"> | Jivaro | Sydney, Sydney Region | [Apply ↗](https://www.adzuna.com.au/details/5980818471?utm_medium=api&utm_source=1aa7baa7) |
-| **Strategic Marketing Leader — Growth, Brand & Customer Impact** <img src="./.github/assets/new.svg" height="16" alt="new"> | Westpac Group | The Rocks, Sydney | [Apply ↗](https://www.adzuna.com.au/details/5980436858?utm_medium=api&utm_source=1aa7baa7) |
-| **Head of Marketing, APAC (12 Months Fixed Term)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Egis Group | Geebung, Brisbane | [Apply ↗](https://www.adzuna.com.au/details/5980436663?utm_medium=api&utm_source=1aa7baa7) |
-| **Marketing Director: Brand & Growth for Audio Strategy** <img src="./.github/assets/new.svg" height="16" alt="new"> | Nova Entertainment | The Rocks, Sydney | [Apply ↗](https://www.adzuna.com.au/details/5980436243?utm_medium=api&utm_source=1aa7baa7) |
-| **Partner Marketing Executive** <img src="./.github/assets/new.svg" height="16" alt="new"> | Tenzo | Marylebone, North West London | [Apply ↗](https://www.adzuna.co.uk/jobs/details/5980861974?utm_medium=api&utm_source=1aa7baa7) |
-| **Head of Marketing, ET Academy** <img src="./.github/assets/new.svg" height="16" alt="new"> | Eva Travel | — | [Apply ↗](https://www.arbeitnow.fr/jobs/companies/eva-travel/head-of-marketing-et-academy-bordeaux-323518) |
-| **Head of Marketing Compliance** <img src="./.github/assets/new.svg" height="16" alt="new"> | OKX | Remote | [Apply ↗](https://weworkremotely.com/remote-jobs/okx-head-of-marketing-compliance) |
+| **Head of Marketing & Communications, Pacific** <img src="./.github/assets/new.svg" height="16" alt="new"> | American International Group, Inc. | The Rocks, Sydney | [Apply ↗](https://www.adzuna.com.au/details/5981616279?utm_medium=api&utm_source=1aa7baa7) |
+| **Head of Brand & Portfolio** <img src="./.github/assets/new.svg" height="16" alt="new"> | u&u Recruitment Partners | Strathfield South, Strathfield Area | [Apply ↗](https://www.adzuna.com.au/details/5981615835?utm_medium=api&utm_source=1aa7baa7) |
+| **Head of Marketing** <img src="./.github/assets/new.svg" height="16" alt="new"> | Bared Footwear | Leigh Creek, Moorabool Area | [Apply ↗](https://www.adzuna.com.au/details/5981615655?utm_medium=api&utm_source=1aa7baa7) |
+| **UKI Value & Promotions Marketing Executive** <img src="./.github/assets/new.svg" height="16" alt="new"> | Deliveroo | London, UK | [Apply ↗](https://www.adzuna.co.uk/jobs/details/5981656425?utm_medium=api&utm_source=1aa7baa7) |
+| **Head of Marketing - Remote (Chicago)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Jobgether | Chicago, Cook County | [Apply ↗](https://www.adzuna.com/details/5981851970?utm_medium=api&utm_source=1aa7baa7) |
+| **Marketing Operations Director** <img src="./.github/assets/new.svg" height="16" alt="new"> | Greenlight Financial Technology | US | [Apply ↗](https://www.adzuna.com/details/5981845807?utm_medium=api&utm_source=1aa7baa7) |
+| **VP of Brand and Communications** <img src="./.github/assets/new.svg" height="16" alt="new"> | Oscilar | US Only | [Apply ↗](https://remoteOK.com/remote-jobs/remote-vp-of-brand-and-communications-oscilar-1138205) |
+| **Head of Marketing** <img src="./.github/assets/new.svg" height="16" alt="new"> | Acommerce | Malaysia-Local | [Apply ↗](https://job-boards.greenhouse.io/acommerce/jobs/8413398) |
 
 <details>
-<summary><b>Show 54 more Marketing Leadership roles</b></summary>
+<summary><b>Show 56 more Marketing Leadership roles</b></summary>
 
 | Role | Company | Location | |
 |:--|:--|:--|:-:|
+| **Manager, Field Marketing Lead** <img src="./.github/assets/new.svg" height="16" alt="new"> | Addepar1 | New York, NY | [Apply ↗](https://job-boards.greenhouse.io/addepar1/jobs/8594212002) |
 | **Marketing Lead, Brand & Communications** | Plenti | Sydney | [Apply ↗](https://jobs.lever.co/plenti/a0f1fa59-b6d3-46dd-bcb2-487c3c8c9b20) |
 | **Marketing Operations Director** | Greenlight | Atlanta (Remote Friendly) | [Apply ↗](https://jobs.lever.co/greenlight/f106b3f8-77a2-401a-9659-474063bfe61b) |
 | **SVP, Brand Strategy** | Avalerehealth | Remote (US) | [Apply ↗](https://jobs.lever.co/avalerehealth/48e22258-1145-4daf-9012-ef88ca6f0cb4) |
 | **Head of Marketing (Cross-Border Payments)** | Coins | Shenzhen | [Apply ↗](https://jobs.lever.co/coins/83b77ffb-a15a-4188-95c7-e26696caf2d2) |
 | **Founding Director of Marketing - Broad Republic** | Americantall | Mississauga | [Apply ↗](https://jobs.lever.co/americantall/1a432071-fa53-461f-820d-8884c2de6696) |
+| **Engagement Marketing Lead** | Lyrahealth | United States | [Apply ↗](https://jobs.lever.co/lyrahealth/87026dd3-68d6-4ad7-9857-5f13d9f6294a) |
 | **VP, Brand Strategy** | Avalerehealth | Remote (US) | [Apply ↗](https://jobs.lever.co/avalerehealth/222ce880-69e6-45d2-ad59-ba91a31c2b2c) |
 | **Head of Marketing** | Athletetoathlete | Santa Monica, CA | [Apply ↗](https://jobs.lever.co/athletetoathlete/642edc21-8e71-4ef7-a5a3-23207e075d8f) |
 | **Director of Marketing Operations** | Megaport | Brisbane, Queensland | [Apply ↗](https://jobs.lever.co/megaport/e2e8c880-b725-4917-b152-76b3bcc49589) |
 | **Head of Marketing** | Esper | Austin, Texas | [Apply ↗](https://jobs.lever.co/esper/5e852773-2599-4791-bbf4-576d506f30d4) |
-| **Senior Director, Marketing Enablement & Operations** | Eqbank | Toronto | [Apply ↗](https://jobs.lever.co/eqbank/67b711ac-3fe8-4abe-8054-918f9152f7b5) |
 | **Senior Vice President, Marketing - Finance & Credit and Risk (R-19808)** | Dnb | Jacksonville - Florida - United States | [Apply ↗](https://jobs.lever.co/dnb/fcbf84fe-5acb-4891-ab5b-12a7b9a0061b) |
 | **Director of Marketing Technology (Multi-Solution Architect)** | Bounteous | United States | [Apply ↗](https://jobs.lever.co/bounteous/d960f2dd-65b4-4f79-819f-2b6561475e90) |
 | **Founding Marketing Lead - Broad Republic** | Americantall | Mississauga | [Apply ↗](https://jobs.lever.co/americantall/455227a3-feb9-4078-b24b-491e71619ef3) |
@@ -868,6 +887,7 @@ Senior leadership that runs the marketing function: VP, CMO, director and head-o
 | **Founding Marketing Lead** | Vega | New York, NY, USA Hybrid | [Apply ↗](https://jobs.exitfive.com/job/2579532-founding-marketing-lead-vega) |
 | **Director of Marketing** | Omniscient Digital | New York, NY, USA Hybrid | [Apply ↗](https://jobs.exitfive.com/job/2558714-director-of-marketing-omniscient-digital) |
 | **Humbly Confident Marketing Lead** | ChiroCat | — | [Apply ↗](https://jobs.superpath.co) |
+| **Head of Marketing Compliance** | OKX | Remote | [Apply ↗](https://weworkremotely.com/remote-jobs/okx-head-of-marketing-compliance) |
 | **Head of Brand** | Ramp | Remote | [Apply ↗](https://jobs.ashbyhq.com/ramp/30323399-3039-499d-a0b6-a891ced89e1e) |
 | **Customer Marketing Lead, Strategic Programs** | Ramp | Remote | [Apply ↗](https://jobs.ashbyhq.com/ramp/657dedaa-a828-4f4f-ae67-9e976127d907) |
 
@@ -877,24 +897,25 @@ Senior leadership that runs the marketing function: VP, CMO, director and head-o
 ## Community
 
 Roles that build and run developer and user communities: forums, Discord and Slack, events and open-source programs.<br>
-<sub><b>34</b> open · <b>2</b> new since the last run · <a href="#browse-by-role">back to top ↑</a></sub>
+<sub><b>35</b> open · <b>3</b> new since the last run · <a href="#browse-by-role">back to top ↑</a></sub>
 
 | Role | Company | Location | |
 |:--|:--|:--|:-:|
-| **Community Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Zachary Daniels | Preston, Lancashire | [Apply ↗](https://www.adzuna.co.uk/jobs/land/ad/5980859334?se=eocn9nrq8RGvOb1av8NgRw&utm_medium=api&utm_source=1aa7baa7&v=EB982DA82CF4D75CEA5D9DE527F4DA80C0A67FD8) |
-| **Community Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | OKX | Remote | [Apply ↗](https://weworkremotely.com/remote-jobs/okx-community-manager) |
+| **Community Engagement Specialist** <img src="./.github/assets/new.svg" height="16" alt="new"> | Rural Health Redesign Center Organizati… | US | [Apply ↗](https://www.adzuna.com/details/5981849792?utm_medium=api&utm_source=1aa7baa7) |
+| **Tourism Community Engagement Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Gainesville Police Department - Georgia | Gainesville, Hall County | [Apply ↗](https://www.adzuna.com/details/5981842035?utm_medium=api&utm_source=1aa7baa7) |
+| **Social Media & Community Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | The Global Talent Co. | Africa | [Apply ↗](https://remoteOK.com/remote-jobs/remote-social-media-community-manager-the-global-talent-co-1138206) |
 | **Community Builder France** | Malt | Paris | [Apply ↗](https://jobs.lever.co/malt/76659d99-caa6-4e31-a36e-5ae10354da37) |
 | **Regional Director, Community Partnerships and Impact - La Crosse, WI** | Ppwi | La Crosse, WI | [Apply ↗](https://jobs.lever.co/ppwi/fca96f05-51b9-4415-9fae-a76b36ab0ee8) |
 | **Regional Director, Community Partnerships and Impact - Appleton, WI** | Ppwi | Appleton, Wisconsin | [Apply ↗](https://jobs.lever.co/ppwi/107ed61a-79fc-4bcd-bddb-31f5f82139ab) |
 | **Assistant Community Manager** | Havenparkcommunities | Linden, MI | [Apply ↗](https://jobs.lever.co/havenparkcommunities/1172a714-7e0c-4ced-95cf-6afc7746cdc7) |
 | **Community Manager, Social & Content - 7 Days to Die / Gestionnaire de communauté, Réseaux…** | Bhvr | Montreal, QC | [Apply ↗](https://jobs.lever.co/bhvr/9b447962-aa10-4b3a-ae1c-c1b1e407eb00) |
-| **Community Manager - Exterminauts / Gestionnaire de communauté - Exterminauts** | Bhvr | Montreal, QC | [Apply ↗](https://jobs.lever.co/bhvr/7f979c5c-129b-4eab-a666-a4ad40180f8f) |
 
 <details>
-<summary><b>Show 26 more Community roles</b></summary>
+<summary><b>Show 27 more Community roles</b></summary>
 
 | Role | Company | Location | |
 |:--|:--|:--|:-:|
+| **Community Manager - Exterminauts / Gestionnaire de communauté - Exterminauts** | Bhvr | Montreal, QC | [Apply ↗](https://jobs.lever.co/bhvr/7f979c5c-129b-4eab-a666-a4ad40180f8f) |
 | **Community Manager** | Havenparkcommunities | Apache Junction, AZ | [Apply ↗](https://jobs.lever.co/havenparkcommunities/05d0aed5-ef2b-49bc-9e89-1a800879347e) |
 | **Promotores de Salud** | Ppgny | Hempstead, NY | [Apply ↗](https://jobs.lever.co/ppgny/55b2be5a-b5b8-4881-96ad-4f5ba256ecb9) |
 | **Senior Community Manager, Influenster** | Bazaarvoice | Austin | [Apply ↗](https://jobs.lever.co/bazaarvoice/79343030-69a8-48c4-8637-dc626163c268) |
@@ -919,8 +940,8 @@ Roles that build and run developer and user communities: forums, Discord and Sla
 | **Community Engagement Manager, Data Centers (Indiana & Kentucky)** | Anthropic | Remote-Friendly, United States | [Apply ↗](https://job-boards.greenhouse.io/anthropic/jobs/5454535008) |
 | **Community Engagement Manager, Data Centers (Montana & Utah)** | Anthropic | Remote-Friendly, United States | [Apply ↗](https://job-boards.greenhouse.io/anthropic/jobs/5454315008) |
 | **Community Engagement Manager, Data Centers (Louisiana)** | Anthropic | Remote-Friendly, United States | [Apply ↗](https://job-boards.greenhouse.io/anthropic/jobs/5452691008) |
-| **Community Engagement Manager, Data Centres (Australia)** | Anthropic | Sydney, Australia / Remote-Friendly, Au… | [Apply ↗](https://job-boards.greenhouse.io/anthropic/jobs/5391999008) |
 | **Community Manager** | Tekmetric | Anywhere Remote only | [Apply ↗](https://jobs.exitfive.com/job/2605693-community-manager-tekmetric) |
+| **Community Manager** | OKX | Remote | [Apply ↗](https://weworkremotely.com/remote-jobs/okx-community-manager) |
 
 </details>
 
@@ -928,38 +949,35 @@ Roles that build and run developer and user communities: forums, Discord and Sla
 ## Full Stack Marketing
 
 Generalist marketers who cover content, demand gen and lifecycle in a single role, common at early-stage startups.<br>
-<sub><b>1</b> open · <a href="#browse-by-role">back to top ↑</a></sub>
+<sub><b>2</b> open · <b>1</b> new since the last run · <a href="#browse-by-role">back to top ↑</a></sub>
 
 | Role | Company | Location | |
 |:--|:--|:--|:-:|
+| **Marketing Generalist / Brand Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | EPIC Health System | Lathrup Village, Oakland County | [Apply ↗](https://www.adzuna.com/details/5981839644?utm_medium=api&utm_source=1aa7baa7) |
 | **Marketing Generalist, BitGo Labs (Contract)** | Bitgo | Palo Alto, California, United States | [Apply ↗](https://job-boards.greenhouse.io/bitgo/jobs/8853156002) |
 
 
 ## SEO / GEO / AEO
 
 Search, generative-engine (GEO) and answer-engine (AEO) optimization, focused on being found by search engines and AI assistants.<br>
-<sub><b>36</b> open · <b>3</b> new since the last run · <a href="#browse-by-role">back to top ↑</a></sub>
+<sub><b>32</b> open · <b>1</b> new since the last run · <a href="#browse-by-role">back to top ↑</a></sub>
 
 | Role | Company | Location | |
 |:--|:--|:--|:-:|
-| **SEO / GEO Search Strategist - 2026 Best Use of AI in Search** <img src="./.github/assets/new.svg" height="16" alt="new"> | RecruitmentRevolution.com | London, UK | [Apply ↗](https://www.adzuna.co.uk/jobs/land/ad/5980860499?se=eocn9nrq8RGvOb1av8NgRw&utm_medium=api&utm_source=1aa7baa7&v=8A6BBCE082FA1C59C33267915DAAFD26F30A3D3F) |
-| **Senior Marketing Manager (SEO, GEO & Social)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Paired | UK | [Apply ↗](https://www.adzuna.co.uk/jobs/details/5980857075?utm_medium=api&utm_source=1aa7baa7) |
-| **Senior SEO Executive** <img src="./.github/assets/new.svg" height="16" alt="new"> | Nextech Group Limited | Balsall Heath, Birmingham | [Apply ↗](https://www.adzuna.co.uk/jobs/details/5980853698?utm_medium=api&utm_source=1aa7baa7) |
-| **SEO - Manager** | Bounteous | United States | [Apply ↗](https://jobs.lever.co/bounteous/1b3784ec-5a33-4581-8429-442dbc0f4f65) |
+| **SEO - Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Bounteous | US Only | [Apply ↗](https://remoteOK.com/remote-jobs/remote-seo-manager-bounteous-1138148) |
 | **Senior Campaign Manager, SEO (Remote or local to Marina del Rey, CA)** | Gr0 | Los Angeles, CA / Remote | [Apply ↗](https://jobs.lever.co/gr0/3f15a443-3551-43df-b854-e898faf5c6c1) |
 | **Editorial Content Specialist (SEO & AEO)** | Envato 2 | Mexico | [Apply ↗](https://jobs.lever.co/envato-2/976e2fe1-42f4-4afe-bb42-13fd44910376) |
 | **AI/SEO Content Specialist** | Lwolf | United States (Remote) | [Apply ↗](https://jobs.lever.co/lwolf/2aaabe8a-b58d-4e10-b347-180438c2dffb) |
 | **Senior GEO & SEO Specialist** | Influ2 | Ukraine | [Apply ↗](https://jobs.lever.co/influ2/03c1e6cb-3419-4f09-8d7d-76ec2dc884e5) |
-
-<details>
-<summary><b>Show 28 more SEO / GEO / AEO roles</b></summary>
-
-| Role | Company | Location | |
-|:--|:--|:--|:-:|
-| **Technical SEO Engineer** | Mactores | Mumbai, MH | [Apply ↗](https://jobs.lever.co/mactores/6b3fe870-8dd2-405f-b842-6b6fe00954e9) |
 | **SEO Content Specialist** | Getwingapp | India | [Apply ↗](https://jobs.lever.co/getwingapp/0ae1a5d5-6345-4abf-a808-48ea23228c84) |
 | **SEO Content Marketer** | Getwingapp | Philippines | [Apply ↗](https://jobs.lever.co/getwingapp/1e716146-9b46-446f-83a6-baeccf4d4156) |
 | **Consultant Senior SEO/GEO - Freelance** | Biggie | Paris | [Apply ↗](https://jobs.lever.co/biggie/5bbffa22-c70b-472e-b081-540d08a353ca) |
+
+<details>
+<summary><b>Show 24 more SEO / GEO / AEO roles</b></summary>
+
+| Role | Company | Location | |
+|:--|:--|:--|:-:|
 | **Director of SEO & AI Search (Remote - West Coast Only & Pacific Time Hours)** | Gr0 | Los Angeles, CA / Remote | [Apply ↗](https://jobs.lever.co/gr0/7df2b68f-553c-4652-9493-bff9de7b1318) |
 | **SEO Content Specialist** | Drivetrain | India | [Apply ↗](https://jobs.lever.co/drivetrain/9abcf3e0-3893-47f5-800f-b920c6c930ed) |
 | **SEO/SEM Generalist** | Coins | Taguig City, Metro Manila, Philippines | [Apply ↗](https://jobs.lever.co/coins/a834b4df-36db-4ac4-aaa7-48a4a9c8cee4) |
@@ -972,6 +990,7 @@ Search, generative-engine (GEO) and answer-engine (AEO) optimization, focused on
 | **Senior SEO & AEO Manager** | Babylist | United States | [Apply ↗](https://www.linkedin.com/jobs/search/?keywords=Senior+SEO+%26+AEO+Manager+Babylist&f_TPR=r604800) |
 | **Head of Sales & Business Development — AEO** | Bloomreach | United States | [Apply ↗](https://job-boards.greenhouse.io/bloomreach/jobs/8393943) |
 | **Strategic Partnerships Lead / Director - AEO/GEO Analytics** | Cloudflare | Hybrid | [Apply ↗](https://boards.greenhouse.io/cloudflare/jobs/8304122?gh_jid=8304122) |
+| **SEO & AI Search Lead** | Onomondo | — | [Apply ↗](https://jobs.superpath.co) |
 | **Senior SEO & AI Search Manager** | ZoomInfo | — | [Apply ↗](https://jobs.superpath.co) |
 | **German Content & SEO Writer** | Metricool | — | [Apply ↗](https://jobs.superpath.co) |
 | **Senior AI Search & SEO Manager** | Backbone | — | [Apply ↗](https://jobs.superpath.co) |
@@ -983,7 +1002,6 @@ Search, generative-engine (GEO) and answer-engine (AEO) optimization, focused on
 | **AEO & GEO Marketing Manager** | Momentous | — | [Apply ↗](https://jobs.superpath.co) |
 | **Senior Manager, Commercial AI Search Strategy (AEO/GEO)** | The New York Times | — | [Apply ↗](https://jobs.superpath.co) |
 | **Senior SEO & GEO Manager** | coches.net | — | [Apply ↗](https://jobs.superpath.co) |
-| **AEO/SEO Content Writer** | OnePay | — | [Apply ↗](https://jobs.superpath.co) |
 
 </details>
 
