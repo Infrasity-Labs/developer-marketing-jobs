@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="150" viewBox="0 0 1280 150" role="img" aria-label="Where listings come from">
 <rect x="0.5" y="0.5" width="1279" height="149" rx="14" fill="#f6f8fa" stroke="#d1d9e0"/>
 <text x="28" y="44" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#1f2328" font-weight="650">Where today's listings come from</text>
-<rect x="28.0" y="70" width="517.7" height="22" rx="4" fill="#6a5af0" fill-opacity="1.0"/>
+<rect x="28.0" y="70" width="530.8" height="22" rx="4" fill="#6a5af0" fill-opacity="1.0"/>
 <rect x="28.0" y="114" width="12" height="12" rx="3" fill="#6a5af0" fill-opacity="1.0"/>
-<text x="48.0" y="125" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#1f2328">ATS feeds  192 · 43%</text>
-<rect x="547.7" y="70" width="377.5" height="22" rx="4" fill="#6a5af0" fill-opacity="0.72"/>
+<text x="48.0" y="125" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#1f2328">ATS feeds  220 · 44%</text>
+<rect x="560.8" y="70" width="400.5" height="22" rx="4" fill="#6a5af0" fill-opacity="0.72"/>
 <rect x="230.0" y="114" width="12" height="12" rx="3" fill="#6a5af0" fill-opacity="0.72"/>
-<text x="250.0" y="125" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#1f2328">Job boards  140 · 31%</text>
-<rect x="927.1" y="70" width="250.7" height="22" rx="4" fill="#6a5af0" fill-opacity="0.48"/>
+<text x="250.0" y="125" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#1f2328">Job boards  166 · 33%</text>
+<rect x="963.3" y="70" width="222.0" height="22" rx="4" fill="#6a5af0" fill-opacity="0.48"/>
 <rect x="439.3" y="114" width="12" height="12" rx="3" fill="#6a5af0" fill-opacity="0.48"/>
-<text x="459.3" y="125" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#1f2328">Company careers sites  93 · 21%</text>
-<rect x="1179.9" y="70" width="70.1" height="22" rx="4" fill="#6a5af0" fill-opacity="0.28"/>
+<text x="459.3" y="125" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#1f2328">Company careers sites  92 · 18%</text>
+<rect x="1187.3" y="70" width="62.7" height="22" rx="4" fill="#6a5af0" fill-opacity="0.28"/>
 <rect x="721.6" y="114" width="12" height="12" rx="3" fill="#6a5af0" fill-opacity="0.28"/>
-<text x="741.6" y="125" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#1f2328">Hand-curated  26 · 6%</text>
+<text x="741.6" y="125" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#1f2328">Hand-curated  26 · 5%</text>
 </svg>
