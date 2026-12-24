@@ -37,14 +37,14 @@
 | Role family | Open | New | |
 |:--|--:|--:|:--|
 | [Developer Advocate / DevRel](#developer-advocate--devrel) | **57** | +26 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/devrel-dark.svg">   <img alt="57 roles" src="./.github/assets/bars/devrel-light.svg"> </picture> |
-| [Technical Writing & Documentation](#technical-writing--documentation) | **28** | +4 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/docs-dark.svg">   <img alt="28 roles" src="./.github/assets/bars/docs-light.svg"> </picture> |
+| [Technical Writing & Documentation](#technical-writing--documentation) | **29** | +5 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/docs-dark.svg">   <img alt="28 roles" src="./.github/assets/bars/docs-light.svg"> </picture> |
 | [Developer Marketing](#developer-marketing) | **84** | +2 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/devmkt-dark.svg">   <img alt="84 roles" src="./.github/assets/bars/devmkt-light.svg"> </picture> |
 | [Product Marketing](#product-marketing) | **180** | +14 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/pmm-dark.svg">   <img alt="180 roles" src="./.github/assets/bars/pmm-light.svg"> </picture> |
 | [Growth & Demand Generation](#growth--demand-generation) | **60** | +7 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/growth-dark.svg">   <img alt="60 roles" src="./.github/assets/bars/growth-light.svg"> </picture> |
 | [Marketing Leadership](#marketing-leadership) | **25** | +2 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/leadership-dark.svg">   <img alt="25 roles" src="./.github/assets/bars/leadership-light.svg"> </picture> |
 | [Community](#community) | **25** | +9 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/community-dark.svg">   <img alt="25 roles" src="./.github/assets/bars/community-light.svg"> </picture> |
 | [Full Stack Marketing](#full-stack-marketing) | **1** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/fullstack-dark.svg">   <img alt="1 roles" src="./.github/assets/bars/fullstack-light.svg"> </picture> |
-| [SEO / GEO / AEO](#seo--geo--aeo) | **14** | +2 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/seo-dark.svg">   <img alt="14 roles" src="./.github/assets/bars/seo-light.svg"> </picture> |
+| [SEO / GEO / AEO](#seo--geo--aeo) | **15** | +3 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/seo-dark.svg">   <img alt="14 roles" src="./.github/assets/bars/seo-light.svg"> </picture> |
 | [Y Combinator Startups](#y-combinator-startups) | **0** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/yc-dark.svg">   <img alt="0 roles" src="./.github/assets/bars/yc-light.svg"> </picture> |
 
 <sub>Bars share one scale. The darker part of each bar is roles added in the last run.</sub>
@@ -159,10 +159,11 @@ Advocates, evangelists and developer-experience engineers who help developers ad
 ## Technical Writing & Documentation
 
 Technical writers, docs engineers and information architects who own documentation, API references and developer guides.<br>
-<sub><b>28</b> open · <b>4</b> new since the last run · <a href="#browse-by-role">back to top ↑</a></sub>
+<sub><b>29</b> open · <b>5</b> new since the last run · <a href="#browse-by-role">back to top ↑</a></sub>
 
 | Role | Company | Location | |
 |:--|:--|:--|:-:|
+| **Technical Writer – Research Security Program** <img src="./.github/assets/new.svg" height="16" alt="new"> | UpSlope, Inc. | Silver Spring, MD | [Apply ↗](https://www.linkedin.com/jobs/view/4503865897/) |
 | **Technical Writer & Editor III** <img src="./.github/assets/new.svg" height="16" alt="new"> | Arsiem | Arlington, VA | [Apply ↗](https://jobs.lever.co/arsiem/7e8b9fc4-7ebe-4458-8e61-9502dcd61f68) |
 | **Technical Writer Senior** <img src="./.github/assets/new.svg" height="16" alt="new"> | General Dynamics Information Technology | Ashburn, Loudoun County | [Apply ↗](https://www.adzuna.com/details/6018311410?utm_medium=api&utm_source=1aa7baa7) |
 | **Cybersecurity Technical Writer / Editor** <img src="./.github/assets/new.svg" height="16" alt="new"> | CACI International | Reston, Fairfax County | [Apply ↗](https://www.adzuna.com/details/6018310502?utm_medium=api&utm_source=1aa7baa7) |
@@ -673,10 +674,11 @@ Generalist marketers who cover content, demand gen and lifecycle in a single rol
 ## SEO / GEO / AEO
 
 Search, generative-engine (GEO) and answer-engine (AEO) optimization, focused on being found by search engines and AI assistants.<br>
-<sub><b>14</b> open · <b>2</b> new since the last run · <a href="#browse-by-role">back to top ↑</a></sub>
+<sub><b>15</b> open · <b>3</b> new since the last run · <a href="#browse-by-role">back to top ↑</a></sub>
 
 | Role | Company | Location | |
 |:--|:--|:--|:-:|
+| **SEO & AI Search Specialist, B2B (Client-Facing)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Howell Studios | Webster, NY | [Apply ↗](https://www.linkedin.com/jobs/view/4504954951/) |
 | **Paid Search and SEO Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | You Garden Ltd | UK | [Apply ↗](https://www.adzuna.co.uk/jobs/details/6018221421?utm_medium=api&utm_source=1aa7baa7) |
 | **SEO & GEO Manager (m/w/d) – Local Search & KI-Sichtbarkeit** <img src="./.github/assets/new.svg" height="16" alt="new"> | pdm solutions GmbH | — | [Apply ↗](https://www.arbeitnow.com/jobs/companies/pdm-solutions-gmbh/seo-geo-manager-local-search-ki-sichtbarkeit-munich-347047) |
 | **Senior Recruiter** | Directive | Toronto | [Apply ↗](https://remoteOK.com/remote-jobs/remote-senior-recruiter-directive-1139270) |
