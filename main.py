@@ -23,6 +23,7 @@ from fetchers import (
     exitfive,
     superpath,
     themincave,
+    thejobsapi,
 )
 
 # --- CONFIG ---
@@ -651,6 +652,7 @@ def main():
         exitfive,
         superpath,
         themincave,
+        thejobsapi,
     ]
     import os
     

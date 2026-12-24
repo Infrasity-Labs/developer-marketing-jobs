@@ -67,6 +67,23 @@ python main.py
 python -c "from fetchers import greenhouse; jobs = greenhouse.fetch(); print(len(jobs))"
 ```
 
+### Try with free sample jobs
+
+Preview one page of the daily US sample from The [Jobs API](https://thejobsapi.com/)
+without credentials. This command only returns normalized rows. The sample
+contains all kinds of jobs, so it may have no marketing roles.
+
+```bash
+python -c "from fetchers.thejobsapi import fetch; print(len(fetch(sample=True)))"
+```
+
+### Connect your account
+
+Set `THEJOBSAPI_KEY` locally or as an Actions secret to enable the optional
+US feed. Each run requests one page of up to 100 jobs against your account
+allowance. Without a key the fetcher skips the run. The nightly board never
+imports preview data.
+
 ### Project Structure
 
 ```text

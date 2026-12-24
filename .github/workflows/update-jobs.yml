@@ -14,7 +14,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        source: [remoteok, remotive, adzuna, arbeitnow, jobicy, himalayas, weworkremotely, muse, devreljobs, devreljob, themincave, devtooljobs]
+        source: [remoteok, remotive, adzuna, arbeitnow, jobicy, himalayas, weworkremotely, muse, devreljobs, devreljob, themincave, devtooljobs, thejobsapi]
     steps:
       - uses: actions/checkout@v4
       
@@ -40,6 +40,7 @@ jobs:
           print(f'Done: {len(jobs)} jobs')
           "
         env:
+          THEJOBSAPI_KEY: ${{ matrix.source == 'thejobsapi' && secrets.THEJOBSAPI_KEY || '' }}
           ADZUNA_APP_ID: ${{ secrets.ADZUNA_APP_ID }}
           ADZUNA_APP_KEY: ${{ secrets.ADZUNA_APP_KEY }}
       
