@@ -36,15 +36,15 @@
 
 | Role family | Open | New | |
 |:--|--:|--:|:--|
-| [Developer Advocate / DevRel](#developer-advocate--devrel) | **57** | +26 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/devrel-dark.svg">   <img alt="57 roles" src="./.github/assets/bars/devrel-light.svg"> </picture> |
-| [Technical Writing & Documentation](#technical-writing--documentation) | **29** | +5 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/docs-dark.svg">   <img alt="28 roles" src="./.github/assets/bars/docs-light.svg"> </picture> |
-| [Developer Marketing](#developer-marketing) | **84** | +2 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/devmkt-dark.svg">   <img alt="84 roles" src="./.github/assets/bars/devmkt-light.svg"> </picture> |
-| [Product Marketing](#product-marketing) | **180** | +14 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/pmm-dark.svg">   <img alt="180 roles" src="./.github/assets/bars/pmm-light.svg"> </picture> |
-| [Growth & Demand Generation](#growth--demand-generation) | **60** | +7 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/growth-dark.svg">   <img alt="60 roles" src="./.github/assets/bars/growth-light.svg"> </picture> |
-| [Marketing Leadership](#marketing-leadership) | **25** | +2 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/leadership-dark.svg">   <img alt="25 roles" src="./.github/assets/bars/leadership-light.svg"> </picture> |
-| [Community](#community) | **25** | +9 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/community-dark.svg">   <img alt="25 roles" src="./.github/assets/bars/community-light.svg"> </picture> |
+| [Developer Advocate / DevRel](#developer-advocate--devrel) | **106** | +75 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/devrel-dark.svg">   <img alt="106 roles" src="./.github/assets/bars/devrel-light.svg"> </picture> |
+| [Technical Writing & Documentation](#technical-writing--documentation) | **143** | +119 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/docs-dark.svg">   <img alt="143 roles" src="./.github/assets/bars/docs-light.svg"> </picture> |
+| [Developer Marketing](#developer-marketing) | **159** | +77 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/devmkt-dark.svg">   <img alt="159 roles" src="./.github/assets/bars/devmkt-light.svg"> </picture> |
+| [Product Marketing](#product-marketing) | **191** | +25 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/pmm-dark.svg">   <img alt="191 roles" src="./.github/assets/bars/pmm-light.svg"> </picture> |
+| [Growth & Demand Generation](#growth--demand-generation) | **62** | +9 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/growth-dark.svg">   <img alt="62 roles" src="./.github/assets/bars/growth-light.svg"> </picture> |
+| [Marketing Leadership](#marketing-leadership) | **28** | +5 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/leadership-dark.svg">   <img alt="28 roles" src="./.github/assets/bars/leadership-light.svg"> </picture> |
+| [Community](#community) | **30** | +14 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/community-dark.svg">   <img alt="30 roles" src="./.github/assets/bars/community-light.svg"> </picture> |
 | [Full Stack Marketing](#full-stack-marketing) | **1** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/fullstack-dark.svg">   <img alt="1 roles" src="./.github/assets/bars/fullstack-light.svg"> </picture> |
-| [SEO / GEO / AEO](#seo--geo--aeo) | **15** | +3 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/seo-dark.svg">   <img alt="14 roles" src="./.github/assets/bars/seo-light.svg"> </picture> |
+| [SEO / GEO / AEO](#seo--geo--aeo) | **126** | +114 | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/seo-dark.svg">   <img alt="126 roles" src="./.github/assets/bars/seo-light.svg"> </picture> |
 | [Y Combinator Startups](#y-combinator-startups) | **0** | — | <picture>   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/bars/yc-dark.svg">   <img alt="0 roles" src="./.github/assets/bars/yc-light.svg"> </picture> |
 
 <sub>Bars share one scale. The darker part of each bar is roles added in the last run.</sub>
@@ -85,10 +85,65 @@ Links go to the company's own posting wherever one exists, not a reposted copy.
 ## Developer Advocate / DevRel
 
 Advocates, evangelists and developer-experience engineers who help developers adopt a product through talks, sample code, content and community feedback.<br>
-<sub><b>57</b> open · <b>26</b> new since the last run · <a href="#browse-by-role">back to top ↑</a></sub>
+<sub><b>106</b> open · <b>75</b> new since the last run · <a href="#browse-by-role">back to top ↑</a></sub>
 
 | Role | Company | Location | |
 |:--|:--|:--|:-:|
+| **Staff Developer Relations Engineer, DeepMind** <img src="./.github/assets/new.svg" height="16" alt="new"> | Google DeepMind | 2 locations | [Apply ↗](https://www.linkedin.com/jobs/view/4498720784/) |
+| **Developer Relations Manager, Higher Education and Research - Physics** <img src="./.github/assets/new.svg" height="16" alt="new"> | NVIDIA | Santa Clara, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4410876468/) |
+| **Senior Developer Relations Engineer, DeepMind** <img src="./.github/assets/new.svg" height="16" alt="new"> | Google DeepMind | New York, United States | [Apply ↗](https://www.linkedin.com/jobs/view/4499348055/) |
+| **Developer Relations** <img src="./.github/assets/new.svg" height="16" alt="new"> | Aspiron Search | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4500022653/) |
+| **Senior AI Developer Relations Advocate - Agentic Applications** <img src="./.github/assets/new.svg" height="16" alt="new"> | Intel | 2 locations | [Apply ↗](https://www.linkedin.com/jobs/view/4499013147/) |
+| **AI Developer Relations - Docs and Learning Experience** <img src="./.github/assets/new.svg" height="16" alt="new"> | Intel | Hillsboro, OR | [Apply ↗](https://www.linkedin.com/jobs/view/4498696924/) |
+| **Senior Director, Developer Relations, Android** <img src="./.github/assets/new.svg" height="16" alt="new"> | Google | Mountain View, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4498667734/) |
+| **Developer Advocate** <img src="./.github/assets/new.svg" height="16" alt="new"> | Ettex | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4499272424/) |
+
+<details>
+<summary><b>Show 98 more Developer Advocate / DevRel roles</b></summary>
+
+| Role | Company | Location | |
+|:--|:--|:--|:-:|
+| **Developer Relations Engineer** <img src="./.github/assets/new.svg" height="16" alt="new"> | MeeBoss | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4498820083/) |
+| **Developer Relations Advocate** <img src="./.github/assets/new.svg" height="16" alt="new"> | Nimble | San Francisco, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4499208478/) |
+| **Senior Developer Relations Manager, Physical AI Metropolis** <img src="./.github/assets/new.svg" height="16" alt="new"> | NVIDIA | Santa Clara, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4497773776/) |
+| **Senior Developer Community Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Mistral | London, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4498268149/) |
+| **Developer Relations** <img src="./.github/assets/new.svg" height="16" alt="new"> | WorkOS | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4495740003/) |
+| **Director, DevRel** <img src="./.github/assets/new.svg" height="16" alt="new"> | Anaconda | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4496962882/) |
+| **Developer Marketing Manager, Campaigns & Ecosystem** <img src="./.github/assets/new.svg" height="16" alt="new"> | Dropbox | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4497836834/) |
+| **Senior Developer Relations Engineer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Cloudsmith | Belfast, Northern Ireland, United Kingd… | [Apply ↗](https://www.linkedin.com/jobs/view/4497837089/) |
+| **Staff Developer Advocate** <img src="./.github/assets/new.svg" height="16" alt="new"> | Pinecone | San Francisco, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4481775652/) |
+| **Developer Advocate** <img src="./.github/assets/new.svg" height="16" alt="new"> | Yugabyte | Texas, United States | [Apply ↗](https://www.linkedin.com/jobs/view/4497676593/) |
+| **AVP, Developer Marketing** <img src="./.github/assets/new.svg" height="16" alt="new"> | Cross River | Fort Lee, NJ | [Apply ↗](https://www.linkedin.com/jobs/view/4497683744/) |
+| **Founding Developer Relations Lead** <img src="./.github/assets/new.svg" height="16" alt="new"> | Talently | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4496907797/) |
+| **Developer Relations & Ecosystem Lead** <img src="./.github/assets/new.svg" height="16" alt="new"> | Clink | San Francisco Bay Area | [Apply ↗](https://www.linkedin.com/jobs/view/4496698974/) |
+| **Senior Developer Advocate, Gaming Advertising** <img src="./.github/assets/new.svg" height="16" alt="new"> | Discord | San Francisco, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4496695489/) |
+| **Director of Product Marketing and Developer Relations** <img src="./.github/assets/new.svg" height="16" alt="new"> | Cloudsmith | Belfast, Northern Ireland, United Kingd… | [Apply ↗](https://www.linkedin.com/jobs/view/4497267675/) |
+| **Senior Developer Relationship Manager - Autonomous Vehicles** <img src="./.github/assets/new.svg" height="16" alt="new"> | NVIDIA | Santa Clara, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4395469506/) |
+| **Developer Evangelist - Community** <img src="./.github/assets/new.svg" height="16" alt="new"> | Xsolla | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4293638752/) |
+| **Developer Advocate – AI & Developer Community** <img src="./.github/assets/new.svg" height="16" alt="new"> | Premier Global Links LLC | New York, NY | [Apply ↗](https://www.linkedin.com/jobs/view/4496240001/) |
+| **Developer Relations Manager, Energy Startups** <img src="./.github/assets/new.svg" height="16" alt="new"> | NVIDIA | Santa Clara, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4435287246/) |
+| **Staff Developer Advocate – Content** <img src="./.github/assets/new.svg" height="16" alt="new"> | LiveKit | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4496236676/) |
+| **Senior Developer Relations Manager, Digital Health Enterprise Developers** <img src="./.github/assets/new.svg" height="16" alt="new"> | NVIDIA | Santa Clara, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4442913440/) |
+| **Senior Developer Relations Manager, Retail and CPG - Physical AI** <img src="./.github/assets/new.svg" height="16" alt="new"> | NVIDIA | Santa Clara, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4486972058/) |
+| **Senior Developer Relations Manager – GR00T End-to-End Workflow** <img src="./.github/assets/new.svg" height="16" alt="new"> | NVIDIA | Santa Clara, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4451474911/) |
+| **Staff Developer Advocate, Community & Events** <img src="./.github/assets/new.svg" height="16" alt="new"> | LiveKit | San Francisco Bay Area | [Apply ↗](https://www.linkedin.com/jobs/view/4451915672/) |
+| **Developer Relations** <img src="./.github/assets/new.svg" height="16" alt="new"> | Cerebras | Sunnyvale, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4487788817/) |
+| **AI Evangelist** <img src="./.github/assets/new.svg" height="16" alt="new"> | Tenex | New York, NY | [Apply ↗](https://www.linkedin.com/jobs/view/4435384796/) |
+| **Head of Developer Relations** <img src="./.github/assets/new.svg" height="16" alt="new"> | Cerebras | Sunnyvale, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4476371793/) |
+| **Developer Relations Manager, Higher Education and Research – AI for Science** <img src="./.github/assets/new.svg" height="16" alt="new"> | NVIDIA | Santa Clara, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4478189258/) |
+| **Founding Developer Relations** <img src="./.github/assets/new.svg" height="16" alt="new"> | Humaans | San Francisco, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4493856003/) |
+| **Senior Developer Relations Manager – World Models Robotics** <img src="./.github/assets/new.svg" height="16" alt="new"> | NVIDIA | Santa Clara, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4451467898/) |
+| **Founding Product Evangelist** <img src="./.github/assets/new.svg" height="16" alt="new"> | k-ID | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4495523203/) |
+| **AI Evangelist - EMEA** <img src="./.github/assets/new.svg" height="16" alt="new"> | Kong | London, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4487284862/) |
+| **Senior AI Developer Relations Advocate — Rack Scale** <img src="./.github/assets/new.svg" height="16" alt="new"> | Intel | 2 locations | [Apply ↗](https://www.linkedin.com/jobs/view/4478800088/) |
+| **Head of Developer Relations** <img src="./.github/assets/new.svg" height="16" alt="new"> | Mapbox | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4479203861/) |
+| **Senior Developer Advocate, Social** <img src="./.github/assets/new.svg" height="16" alt="new"> | LiveKit | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4460680664/) |
+| **Senior Developer Advocate, OpenTelemetry** <img src="./.github/assets/new.svg" height="16" alt="new"> | Datadog | New York, United States | [Apply ↗](https://www.linkedin.com/jobs/view/4495221606/) |
+| **Developer Relations** <img src="./.github/assets/new.svg" height="16" alt="new"> | Nango | San Francisco, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4493447645/) |
+| **Developer Relations Manager, Higher Education and Research - Foundational AI** <img src="./.github/assets/new.svg" height="16" alt="new"> | NVIDIA | Santa Clara, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4468783276/) |
+| **Senior Developer Relations** <img src="./.github/assets/new.svg" height="16" alt="new"> | Radiant | Gloucester, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4479206232/) |
+| **Developer Relations** <img src="./.github/assets/new.svg" height="16" alt="new"> | Monid | San Francisco, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4494798538/) |
+| **Developer Relations Manager, Quantum Computing — National Labs and Federal** <img src="./.github/assets/new.svg" height="16" alt="new"> | NVIDIA | California, United States | [Apply ↗](https://www.linkedin.com/jobs/view/4450503296/) |
 | **Senior Developer Advocate** <img src="./.github/assets/new.svg" height="16" alt="new"> | Elastic | Greece | [Apply ↗](https://jobs.elastic.co/jobs?gh_jid=8283694&gh_jid=8283694) |
 | **Senior Director, Developer Relations** <img src="./.github/assets/new.svg" height="16" alt="new"> | Twilio | United States | [Apply ↗](https://www.linkedin.com/jobs/search/?keywords=Senior+Director%2C+Developer+Relations+Twilio&f_TPR=r604800) |
 | **Global Account Manager, Developer Relations - Google** <img src="./.github/assets/new.svg" height="16" alt="new"> | NVIDIA | Remote | [Apply ↗](https://weworkremotely.com/remote-jobs/nvidia-global-account-manager-developer-relations-google?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs) |
@@ -97,12 +152,6 @@ Advocates, evangelists and developer-experience engineers who help developers ad
 | **Developer Community Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Yugabyte | — | [Apply ↗](https://www.devreljobs.com/jobs/developer-community-manager-yugabyte-1205) |
 | **Developer Advocate** <img src="./.github/assets/new.svg" height="16" alt="new"> | fal | — | [Apply ↗](https://www.devreljobs.com/jobs/developer-advocate-fal-1204) |
 | **Developer Relations Engineer - USA** <img src="./.github/assets/new.svg" height="16" alt="new"> | Storyblok | — | [Apply ↗](https://www.devreljobs.com/jobs/developer-relations-engineer-usa-storyblok-1202) |
-
-<details>
-<summary><b>Show 49 more Developer Advocate / DevRel roles</b></summary>
-
-| Role | Company | Location | |
-|:--|:--|:--|:-:|
 | **Developer Relations** <img src="./.github/assets/new.svg" height="16" alt="new"> | bem | — | [Apply ↗](https://www.devreljobs.com/jobs/developer-relations-bem-1201) |
 | **Robotics DevRel Engineer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Voxel51 | — | [Apply ↗](https://www.devreljobs.com/jobs/robotics-devrel-engineer-voxel51-1200) |
 | **Senior Developer Advocate, AI Content & Community** <img src="./.github/assets/new.svg" height="16" alt="new"> | SambaNova | — | [Apply ↗](https://www.devreljobs.com/jobs/senior-developer-advocate-ai-content-community-sambanova-1199) |
@@ -159,10 +208,130 @@ Advocates, evangelists and developer-experience engineers who help developers ad
 ## Technical Writing & Documentation
 
 Technical writers, docs engineers and information architects who own documentation, API references and developer guides.<br>
-<sub><b>29</b> open · <b>5</b> new since the last run · <a href="#browse-by-role">back to top ↑</a></sub>
+<sub><b>143</b> open · <b>119</b> new since the last run · <a href="#browse-by-role">back to top ↑</a></sub>
 
 | Role | Company | Location | |
 |:--|:--|:--|:-:|
+| **Principal Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Microchip Technology Inc. | Hauppauge, NY | [Apply ↗](https://www.linkedin.com/jobs/view/4500613107/) |
+| **Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Raft | Colorado Springs, CO | [Apply ↗](https://www.linkedin.com/jobs/view/4499613653/) |
+| **Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Tech Mahindra | Wichita, Kansas Metropolitan Area | [Apply ↗](https://www.linkedin.com/jobs/view/4499388679/) |
+| **S1000D Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Decision Technologies, Inc. | Virginia Beach, VA | [Apply ↗](https://www.linkedin.com/jobs/view/4500493328/) |
+| **Academy Content Specialist (Technical Writer)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Swap | London, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4491590000/) |
+| **Technical Writer I** <img src="./.github/assets/new.svg" height="16" alt="new"> | Kelly Science, Engineering, Technology… | Irvine, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4499363050/) |
+| **Senior Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | KeyBank | Amherst, NY | [Apply ↗](https://www.linkedin.com/jobs/view/4499355064/) |
+| **Senior Technical Writer, Instruments** <img src="./.github/assets/new.svg" height="16" alt="new"> | 10x Genomics | Pleasanton, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4499302925/) |
+
+<details>
+<summary><b>Show 135 more Technical Writing & Documentation roles</b></summary>
+
+| Role | Company | Location | |
+|:--|:--|:--|:-:|
+| **Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Jobsought | West Brighton, NY | [Apply ↗](https://www.linkedin.com/jobs/view/4500225569/) |
+| **Technical Writer, Data Centers** <img src="./.github/assets/new.svg" height="16" alt="new"> | JLL | Amarillo, TX | [Apply ↗](https://www.linkedin.com/jobs/view/4500083886/) |
+| **Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Roche | Somerville, NJ | [Apply ↗](https://www.linkedin.com/jobs/view/4500017699/) |
+| **Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Brunswick Corporation | Fond du Lac, WI | [Apply ↗](https://www.linkedin.com/jobs/view/4500012522/) |
+| **Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Mercury Marine | Fond du Lac, WI | [Apply ↗](https://www.linkedin.com/jobs/view/4499890717/) |
+| **Technical Author** <img src="./.github/assets/new.svg" height="16" alt="new"> | IC Resources | Greater Bristol Area, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4499895148/) |
+| **Senior Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Hitachi Vantara | Ventura, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4499818078/) |
+| **Senior Technical Writer- A&A** <img src="./.github/assets/new.svg" height="16" alt="new"> | Association of International Certified… | Durham, NC | [Apply ↗](https://www.linkedin.com/jobs/view/4499473659/) |
+| **Technical Author** <img src="./.github/assets/new.svg" height="16" alt="new"> | Akkodis | Allen Park, MI | [Apply ↗](https://www.linkedin.com/jobs/view/4496480959/) |
+| **Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Bristol Myers Squibb | New Brunswick, NJ | [Apply ↗](https://www.linkedin.com/jobs/view/4496481106/) |
+| **Portfolio Manager & Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Boarhog LLC | San Diego, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4499287356/) |
+| **User Training and Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Remote Hunter | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4498603530/) |
+| **Senior Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | building3 | New York City Metropolitan Area | [Apply ↗](https://www.linkedin.com/jobs/view/4496465757/) |
+| **Engineering Technical Writer (FAA)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Aavalar Consulting, Inc | West Berlin, NJ | [Apply ↗](https://www.linkedin.com/jobs/view/4499266894/) |
+| **Training and Documentation support** <img src="./.github/assets/new.svg" height="16" alt="new"> | Lorien | London Area, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4499249909/) |
+| **Senior Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Open Systems Technologies Corporation | 2 locations | [Apply ↗](https://www.linkedin.com/jobs/view/4499258160/) |
+| **Training/Documentation Manager (Hybrid) - 29636** <img src="./.github/assets/new.svg" height="16" alt="new"> | Enlighten | Columbia, MD | [Apply ↗](https://www.linkedin.com/jobs/view/4456390856/) |
+| **UX Content Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | KeyBank | Brooklyn, OH | [Apply ↗](https://www.linkedin.com/jobs/view/4497581778/) |
+| **Senior Technical Documentation, Parts and Annotation Specialist (Remote)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Crewlia | United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4499211832/) |
+| **Senior Technical Documentation Specialist (Remote)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Crewlia | United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4499213854/) |
+| **Sr. Technical Writer II (6894)** <img src="./.github/assets/new.svg" height="16" alt="new"> | MetroStar | Reston, VA | [Apply ↗](https://www.linkedin.com/jobs/view/4496184710/) |
+| **Technical Writer (R5662)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Shield | Dallas, TX | [Apply ↗](https://www.linkedin.com/jobs/view/4491213047/) |
+| **Technical Writer/Editor 2** <img src="./.github/assets/new.svg" height="16" alt="new"> | Remote Hunter | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4498001275/) |
+| **Documentation Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Sterling Engineering | Elgin, IL | [Apply ↗](https://www.linkedin.com/jobs/view/4489983917/) |
+| **Senior Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Tekmeron Systems | Aurora, CO | [Apply ↗](https://www.linkedin.com/jobs/view/4497587811/) |
+| **User Training and Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Stealth Solutions, Inc. | Sterling, VA | [Apply ↗](https://www.linkedin.com/jobs/view/4498899238/) |
+| **Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Gromelski & Associates, Inc. | Manassas, VA | [Apply ↗](https://www.linkedin.com/jobs/view/4496167905/) |
+| **Senior Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Antithesis | Vienna, VA | [Apply ↗](https://www.linkedin.com/jobs/view/4498255561/) |
+| **Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | jobply | Humble, TX | [Apply ↗](https://www.linkedin.com/jobs/view/4497323534/) |
+| **Technical Writer & Content Lead** <img src="./.github/assets/new.svg" height="16" alt="new"> | Worldscape | Redmond, WA | [Apply ↗](https://www.linkedin.com/jobs/view/4473028394/) |
+| **Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Mastech | Albany, New York Metropolitan Area | [Apply ↗](https://www.linkedin.com/jobs/view/4495417851/) |
+| **Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Process Alliance | Indianapolis, IN | [Apply ↗](https://www.linkedin.com/jobs/view/4497302095/) |
+| **Technical Writer / Technical Documentation Lead - JobID-0335** <img src="./.github/assets/new.svg" height="16" alt="new"> | Innovative Defense Technologies (IDT) | Arlington, VA | [Apply ↗](https://www.linkedin.com/jobs/view/4487505000/) |
+| **Sr. Technical Writer, Operations** <img src="./.github/assets/new.svg" height="16" alt="new"> | Jobot | Costa Mesa, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4495456488/) |
+| **Technical Documentation Specialist** <img src="./.github/assets/new.svg" height="16" alt="new"> | CooperSurgical | Falmouth, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4497802863/) |
+| **(782) Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Arlo Solutions | Silver Spring, MD | [Apply ↗](https://www.linkedin.com/jobs/view/4485639346/) |
+| **Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | SOSi | Charleston, SC | [Apply ↗](https://www.linkedin.com/jobs/view/4497819633/) |
+| **Senior Technical Writer I** <img src="./.github/assets/new.svg" height="16" alt="new"> | Rocket Lab | Long Beach, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4487865665/) |
+| **Technical Writer & Instructional Designer** <img src="./.github/assets/new.svg" height="16" alt="new"> | C5MI | Jacksonville Beach, FL | [Apply ↗](https://www.linkedin.com/jobs/view/4495196732/) |
+| **Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | D&L Oil Tools | Tulsa, OK | [Apply ↗](https://www.linkedin.com/jobs/view/4496906710/) |
+| **Technical Author** <img src="./.github/assets/new.svg" height="16" alt="new"> | Free-Work UK | Bristol, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4495129620/) |
+| **Technical Writer III** <img src="./.github/assets/new.svg" height="16" alt="new"> | ActioNet, Inc. | Germantown, MD | [Apply ↗](https://www.linkedin.com/jobs/view/4497015068/) |
+| **Technical Author : Owner Manuals** <img src="./.github/assets/new.svg" height="16" alt="new"> | TipTopJob | Crewe-By-Farndon, England, United Kingd… | [Apply ↗](https://www.linkedin.com/jobs/view/4496738751/) |
+| **Automotive Technical Content Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Instinct Resourcing | England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4496711859/) |
+| **Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | ITA International | Newport News, VA | [Apply ↗](https://www.linkedin.com/jobs/view/4497246293/) |
+| **Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Trust Automation, Inc. | Greater San Luis Obispo Area | [Apply ↗](https://www.linkedin.com/jobs/view/4496678475/) |
+| **Senior Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | SciTec | Boulder, CO | [Apply ↗](https://www.linkedin.com/jobs/view/4496760907/) |
+| **Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | InterImage | Columbia, MD | [Apply ↗](https://www.linkedin.com/jobs/view/4496781341/) |
+| **Technical Writer III** <img src="./.github/assets/new.svg" height="16" alt="new"> | Gulfstream Aerospace | Savannah, GA | [Apply ↗](https://www.linkedin.com/jobs/view/4496657651/) |
+| **Technical Writer II** <img src="./.github/assets/new.svg" height="16" alt="new"> | Gulfstream Aerospace | Savannah, GA | [Apply ↗](https://www.linkedin.com/jobs/view/4496660660/) |
+| **Technical Writer III** <img src="./.github/assets/new.svg" height="16" alt="new"> | CP Marine LLC | District of Columbia, United States | [Apply ↗](https://www.linkedin.com/jobs/view/4497204501/) |
+| **Senior Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | SES Space & Defense | Reston, VA | [Apply ↗](https://www.linkedin.com/jobs/view/4485385772/) |
+| **Technical Author** <img src="./.github/assets/new.svg" height="16" alt="new"> | Anord Mardix | Kendal, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4496621098/) |
+| **Technical Author** <img src="./.github/assets/new.svg" height="16" alt="new"> | Gattaca | Christchurch, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4494845428/) |
+| **Junior Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | X-Bow Systems | Luling, TX | [Apply ↗](https://www.linkedin.com/jobs/view/4494877066/) |
+| **Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | By Light Professional IT Services | Orlando, FL | [Apply ↗](https://www.linkedin.com/jobs/view/4496602241/) |
+| **Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Technical Safety Services | Indianapolis, IN | [Apply ↗](https://www.linkedin.com/jobs/view/4496592039/) |
+| **Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | World Wide Technology | Denver, CO | [Apply ↗](https://www.linkedin.com/jobs/view/4496256488/) |
+| **Developer Content Engineer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Arm | Cambridge, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4496231971/) |
+| **Technical Author** <img src="./.github/assets/new.svg" height="16" alt="new"> | QinetiQ | Ashford, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4462345023/) |
+| **Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | MANITOU Group | West Bend, WI | [Apply ↗](https://www.linkedin.com/jobs/view/4496234068/) |
+| **Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | United Software Group Inc | Santa Clara, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4494562977/) |
+| **Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Programmers.io | Santa Clara, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4496219508/) |
+| **Technical Writer/Scientific** <img src="./.github/assets/new.svg" height="16" alt="new"> | Merck | Durham, NC | [Apply ↗](https://www.linkedin.com/jobs/view/4496526037/) |
+| **Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | TipTopJob | Daventry, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4495821135/) |
+| **Technical Writer (4008)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Navarro Research and Engineering | Idaho Falls, ID | [Apply ↗](https://www.linkedin.com/jobs/view/4486228974/) |
+| **Compliance And Documentation Technologist** <img src="./.github/assets/new.svg" height="16" alt="new"> | Baker & Baker | Wirral, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4495816671/) |
+| **Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | XNRGY Climate Systems | Mesa, AZ | [Apply ↗](https://www.linkedin.com/jobs/view/4480535253/) |
+| **Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Bradford White | Middleville, MI | [Apply ↗](https://www.linkedin.com/jobs/view/4488085570/) |
+| **Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Long Wave Inc. | Oklahoma City, OK | [Apply ↗](https://www.linkedin.com/jobs/view/4461933196/) |
+| **Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Robinson Helicopter Company | Torrance, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4344714036/) |
+| **Technical Writer (Remote)** <img src="./.github/assets/new.svg" height="16" alt="new"> | ALTEN Technology USA | Westminster, CO | [Apply ↗](https://www.linkedin.com/jobs/view/4488047601/) |
+| **Technical Writer II** <img src="./.github/assets/new.svg" height="16" alt="new"> | Synectic Solutions, Inc. | Norco, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4495576326/) |
+| **Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Talemexa | Irvine, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4495056639/) |
+| **Technical Writer (contract)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Microsoft | Redmond, WA | [Apply ↗](https://www.linkedin.com/jobs/view/4495033574/) |
+| **Technical Author** <img src="./.github/assets/new.svg" height="16" alt="new"> | MSX International | Fountain Valley, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4487793446/) |
+| **Technical Author** <img src="./.github/assets/new.svg" height="16" alt="new"> | Babcock International Group | Faslane Port, Scotland, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4493834367/) |
+| **Sr. Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Analogic | Salem, NH | [Apply ↗](https://www.linkedin.com/jobs/view/4494949959/) |
+| **Senior Technical Author** <img src="./.github/assets/new.svg" height="16" alt="new"> | Darktrace | Greater Cambridge Area | [Apply ↗](https://www.linkedin.com/jobs/view/4486711110/) |
+| **Sr. Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | ProMach | Moorestown, NJ | [Apply ↗](https://www.linkedin.com/jobs/view/4478181096/) |
+| **Senior Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Intuitive | Sunnyvale, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4470641925/) |
+| **Scientific Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Medpace | Cincinnati, OH | [Apply ↗](https://www.linkedin.com/jobs/view/4330626069/) |
+| **Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Technatomy Corporation | Chantilly, VA | [Apply ↗](https://www.linkedin.com/jobs/view/4493805005/) |
+| **Technical Content Specialist** <img src="./.github/assets/new.svg" height="16" alt="new"> | Universal Orlando Resort | Orlando, FL | [Apply ↗](https://www.linkedin.com/jobs/view/4486065444/) |
+| **Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Maximus | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4494649684/) |
+| **Technical Writer I** <img src="./.github/assets/new.svg" height="16" alt="new"> | EBizCharge | Irvine, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4494955709/) |
+| **Technical Writer (R-00268)** <img src="./.github/assets/new.svg" height="16" alt="new"> | True Zero Technologies | Washington, DC | [Apply ↗](https://www.linkedin.com/jobs/view/4494953931/) |
+| **Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Silfex, Inc. - A Division of Lam Resear… | Springfield, OH | [Apply ↗](https://www.linkedin.com/jobs/view/4494665578/) |
+| **Technical Writer, Veeqo** <img src="./.github/assets/new.svg" height="16" alt="new"> | Veeqo | Swansea, Wales, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4487290004/) |
+| **Technical Writer I** <img src="./.github/assets/new.svg" height="16" alt="new"> | AAR | Greensboro--Winston-Salem--High Point A… | [Apply ↗](https://www.linkedin.com/jobs/view/4478187876/) |
+| **Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | SiloSmashers, Inc. | Washington, DC | [Apply ↗](https://www.linkedin.com/jobs/view/4494951150/) |
+| **Automotive Technical Author/Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Expleo Group | Surrey, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4479059636/) |
+| **Technical writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Vertage | Dearborn, MI | [Apply ↗](https://www.linkedin.com/jobs/view/4494922479/) |
+| **Technical Writer 3** <img src="./.github/assets/new.svg" height="16" alt="new"> | Onto Innovation | Budd Lake, NJ | [Apply ↗](https://www.linkedin.com/jobs/view/4487228290/) |
+| **Technical Writer 1** <img src="./.github/assets/new.svg" height="16" alt="new"> | Onto Innovation | Hillsboro, OR | [Apply ↗](https://www.linkedin.com/jobs/view/4487207926/) |
+| **Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | AVIAN | Panama City, FL | [Apply ↗](https://www.linkedin.com/jobs/view/4494787649/) |
+| **Engineering Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Actalent | Riverside, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4494474501/) |
+| **Technical Writer – Test & Measurement Equipment** <img src="./.github/assets/new.svg" height="16" alt="new"> | Triplett Test Equipment & Tools | Merrimack, NH | [Apply ↗](https://www.linkedin.com/jobs/view/4494773603/) |
+| **Technical Writer ll** <img src="./.github/assets/new.svg" height="16" alt="new"> | Odyssey | Laughlin AFB, TX | [Apply ↗](https://www.linkedin.com/jobs/view/4494750085/) |
+| **Senior Technical Documentation Specialist – Data Center Operations** <img src="./.github/assets/new.svg" height="16" alt="new"> | Cologix, Inc. | 2 locations | [Apply ↗](https://www.linkedin.com/jobs/view/4494462116/) |
+| **Scientific Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Axle | Rockville, MD | [Apply ↗](https://www.linkedin.com/jobs/view/4494743004/) |
+| **Technical Writer I** <img src="./.github/assets/new.svg" height="16" alt="new"> | B. Braun Medical Inc. (US) | Irvine, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4494755152/) |
+| **Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | NCCER | Alachua, FL | [Apply ↗](https://www.linkedin.com/jobs/view/4494417903/) |
+| **Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | General Atomics | San Diego, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4494167241/) |
+| **Senior Technical Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Maximus | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4494148927/) |
+| **Technical Content Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Bray International, Inc. | Greater Houston | [Apply ↗](https://www.linkedin.com/jobs/view/4411544598/) |
 | **Technical Writer – Research Security Program** <img src="./.github/assets/new.svg" height="16" alt="new"> | UpSlope, Inc. | Silver Spring, MD | [Apply ↗](https://www.linkedin.com/jobs/view/4503865897/) |
 | **Technical Writer & Editor III** <img src="./.github/assets/new.svg" height="16" alt="new"> | Arsiem | Arlington, VA | [Apply ↗](https://jobs.lever.co/arsiem/7e8b9fc4-7ebe-4458-8e61-9502dcd61f68) |
 | **Technical Writer Senior** <img src="./.github/assets/new.svg" height="16" alt="new"> | General Dynamics Information Technology | Ashburn, Loudoun County | [Apply ↗](https://www.adzuna.com/details/6018311410?utm_medium=api&utm_source=1aa7baa7) |
@@ -172,12 +341,6 @@ Technical writers, docs engineers and information architects who own documentati
 | **Technical Writer (CBP)** | Agile Defense | Ashburn, VA | [Apply ↗](https://jobs.lever.co/agile-defense/4d37db04-1b03-4156-9ef1-215b0234bf3f) |
 | **Staff Technical Writer** | Gitlab | Remote, Canada; Remote, Poland; Remote… | [Apply ↗](https://job-boards.greenhouse.io/gitlab/jobs/8922693002) |
 | **Staff Technical Writer** | Fivetran | Bengaluru, Karnataka, India, APAC | [Apply ↗](https://www.fivetran.com/careers/job?gh_jid=8010276003) |
-
-<details>
-<summary><b>Show 20 more Technical Writing & Documentation roles</b></summary>
-
-| Role | Company | Location | |
-|:--|:--|:--|:-:|
 | **SEO Technical Content Writer** | Sonar | Remote | [Apply ↗](https://devtooljobs.com/marketing/seo-technical-content-writer-sonar-55352855) |
 | **Docs Lead, Platform** | Anthropic | San Francisco, CA / New York City, NY | [Apply ↗](https://job-boards.greenhouse.io/anthropic/jobs/5482310008) |
 | **Technical Writer** | Cloudflare | Hybrid | [Apply ↗](https://boards.greenhouse.io/cloudflare/jobs/8438792?gh_jid=8438792) |
@@ -205,10 +368,91 @@ Technical writers, docs engineers and information architects who own documentati
 ## Developer Marketing
 
 Marketers who reach a technical audience: content, campaigns, lifecycle and growth aimed at developers.<br>
-<sub><b>84</b> open · <b>2</b> new since the last run · <a href="#browse-by-role">back to top ↑</a></sub>
+<sub><b>159</b> open · <b>77</b> new since the last run · <a href="#browse-by-role">back to top ↑</a></sub>
 
 | Role | Company | Location | |
 |:--|:--|:--|:-:|
+| **Content Marketing Manager at Sport & Fitness startup (£50-65k)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Jumpstart | London Area, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4500804009/) |
+| **Content Lead at AI startup (£80-90k)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Jumpstart | London Area, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4500694243/) |
+| **Content Marketing Lead** <img src="./.github/assets/new.svg" height="16" alt="new"> | Acrisure | London, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4500423501/) |
+| **Developer Community Marketing Manager (US)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Verda | San Francisco, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4500409033/) |
+| **Content Marketing Manager - Remote** <img src="./.github/assets/new.svg" height="16" alt="new"> | Torentify | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4500287253/) |
+| **Content Marketing Manager at Fintech startup (£50-65k)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Jumpstart | London Area, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4500242963/) |
+| **Content Marketing Manager at Health & Wellness startup (£50-65k)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Jumpstart | London Area, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4500250376/) |
+| **Senior Manager, Product and Content Marketing** <img src="./.github/assets/new.svg" height="16" alt="new"> | Evertune AI | New York, NY | [Apply ↗](https://www.linkedin.com/jobs/view/4499080304/) |
+
+<details>
+<summary><b>Show 151 more Developer Marketing roles</b></summary>
+
+| Role | Company | Location | |
+|:--|:--|:--|:-:|
+| **Content Marketing Manager, Missionforce** <img src="./.github/assets/new.svg" height="16" alt="new"> | Salesforce | McLean, VA | [Apply ↗](https://www.linkedin.com/jobs/view/4499094340/) |
+| **Shopper Activation & Content Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Groupe SEB UK (Tefal) | Datchet, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4497474810/) |
+| **Content Marketing Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | TurnPoint Services | Louisville, KY | [Apply ↗](https://www.linkedin.com/jobs/view/4497480400/) |
+| **Marketing & Content Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | New England Innovation Academy | Marlborough, MA | [Apply ↗](https://www.linkedin.com/jobs/view/4499043347/) |
+| **Digital & Content Marketing Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Mackle Petfoods | Dungannon, Northern Ireland, United Kin… | [Apply ↗](https://www.linkedin.com/jobs/view/4499883943/) |
+| **Brand & Content Marketing Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Constant Hire | Miami, FL | [Apply ↗](https://www.linkedin.com/jobs/view/4498641456/) |
+| **Content Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | WesTech Engineering | Salt Lake City, UT | [Apply ↗](https://www.linkedin.com/jobs/view/4498492910/) |
+| **Senior Technical Marketing Manager, AI** <img src="./.github/assets/new.svg" height="16" alt="new"> | Ladders | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4496462312/) |
+| **Content Marketing Manager at Consumer Brands startup (£50-65k)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Jumpstart | London Area, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4499238470/) |
+| **Content Marketing Manager at Legal Tech startup** <img src="./.github/assets/new.svg" height="16" alt="new"> | Jumpstart | London Area, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4499247011/) |
+| **Lead Principal Product Marketing Manager- DB Developer Audience Focus** <img src="./.github/assets/new.svg" height="16" alt="new"> | Oracle | Redwood City, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4473419342/) |
+| **Global Sales & Marketing Content Director** <img src="./.github/assets/new.svg" height="16" alt="new"> | Arcadis | 2 locations | [Apply ↗](https://www.linkedin.com/jobs/view/4497738211/) |
+| **Digital Marketing & Content Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Paradigm Senior Services | Miami-Fort Lauderdale Area | [Apply ↗](https://www.linkedin.com/jobs/view/4498923473/) |
+| **Global Content Manager, Residential Energy Hardware** <img src="./.github/assets/new.svg" height="16" alt="new"> | Tesla | Palo Alto, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4497357801/) |
+| **SEO Content Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | SalaryGuide | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4498203142/) |
+| **Sr. Content Marketing Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Larridin, Inc. | South San Francisco, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4486650484/) |
+| **Brand & Content Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Henry Schein One UK | United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4498199585/) |
+| **Marketing Content Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | LHH | Orlando, FL | [Apply ↗](https://www.linkedin.com/jobs/view/4497307124/) |
+| **Content Marketing Manager at EdTech startup** <img src="./.github/assets/new.svg" height="16" alt="new"> | Jumpstart | London Area, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4498148351/) |
+| **Content Marketing Manager at VC backed Sport & Fitness startups (£50-65k)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Jumpstart | London Area, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4498135736/) |
+| **Content Marketing Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Vista Health | Greater Manchester, England, United Kin… | [Apply ↗](https://www.linkedin.com/jobs/view/4498127411/) |
+| **Marketing Content Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Siemens | Livonia, MI | [Apply ↗](https://www.linkedin.com/jobs/view/4497101868/) |
+| **Social Content Lead** <img src="./.github/assets/new.svg" height="16" alt="new"> | SUMO | London Area, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4495405002/) |
+| **Content Marketing Manager, B2b Marketing** <img src="./.github/assets/new.svg" height="16" alt="new"> | Agoda | 2 locations | [Apply ↗](https://www.linkedin.com/jobs/view/4496960021/) |
+| **Content Marketing Manager, B2b Marketing** <img src="./.github/assets/new.svg" height="16" alt="new"> | Rocket Travel by Agoda | 2 locations | [Apply ↗](https://www.linkedin.com/jobs/view/4496959319/) |
+| **Content Marketing Manager at Fintech startups (£50-65k)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Jumpstart | London Area, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4497650195/) |
+| **Brand & Content Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Software of Excellence | United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4496927723/) |
+| **Content Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Michael Page | East Riding Of Yorkshire, England, Unit… | [Apply ↗](https://www.linkedin.com/jobs/view/4497634131/) |
+| **Content Marketing Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Aparium Hotel Group | Chicago, IL | [Apply ↗](https://www.linkedin.com/jobs/view/4495108338/) |
+| **Product Marketing & Content Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | nimble solutions | Chesterfield, MO | [Apply ↗](https://www.linkedin.com/jobs/view/4497235236/) |
+| **Content Marketing Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Incompass | Boston, MA | [Apply ↗](https://www.linkedin.com/jobs/view/4497069256/) |
+| **Marketing Content Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Ambition | London Area, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4496643236/) |
+| **Brand & Content Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Arbor Education | London, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4496707138/) |
+| **Content Marketing Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Serval | New York, NY | [Apply ↗](https://www.linkedin.com/jobs/view/4487973801/) |
+| **Content Marketing Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Trellix | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4496554491/) |
+| **Content Marketing Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Navanta | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4496223617/) |
+| **Content Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Cera | London Area, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4494573179/) |
+| **Editorial Content Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Darktrace | United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4495987624/) |
+| **Senior Content Marketing Manager: Performance** <img src="./.github/assets/new.svg" height="16" alt="new"> | Relay | Raleigh, NC | [Apply ↗](https://www.linkedin.com/jobs/view/4496397715/) |
+| **Content Marketing Lead** <img src="./.github/assets/new.svg" height="16" alt="new"> | Radley James | New York City Metropolitan Area | [Apply ↗](https://www.linkedin.com/jobs/view/4496387883/) |
+| **Content Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Quectel | United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4494206167/) |
+| **Content Marketing Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Wpromote | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4488077924/) |
+| **Technical Marketing Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | SentinelOne | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4479838613/) |
+| **Therapy Content Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | icotec | Boston, MA | [Apply ↗](https://www.linkedin.com/jobs/view/4488159189/) |
+| **Content Marketing Lead - Series A AI Finance Startup -** <img src="./.github/assets/new.svg" height="16" alt="new"> | Closr | New York, United States | [Apply ↗](https://www.linkedin.com/jobs/view/4493814938/) |
+| **Content Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Husch Blackwell | Chattanooga, TN | [Apply ↗](https://www.linkedin.com/jobs/view/4486532605/) |
+| **SEO/AEO Content Strategist** <img src="./.github/assets/new.svg" height="16" alt="new"> | WuXi AppTec | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4495035690/) |
+| **Content Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Herbalife | Uxbridge, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4487731946/) |
+| **Social Content Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Monzo | London, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4495038382/) |
+| **Ryder Cup Social Content Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | DP World Tour | Wentworth, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4495014333/) |
+| **Content Marketing Lead** <img src="./.github/assets/new.svg" height="16" alt="new"> | Verda | London, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4487727293/) |
+| **Content Marketing Manager at Consumer Brands startups (£50-65k)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Jumpstart | London Area, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4495267712/) |
+| **Content Marketing Manager at PropTech startups (£50-65k)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Jumpstart | London Area, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4495280109/) |
+| **Content Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Bamboo Nine | Brighton, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4495290052/) |
+| **Social Media & Content Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | WeAreAspire | City Of London, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4493803648/) |
+| **Content Marketing Manager / Full Remote** <img src="./.github/assets/new.svg" height="16" alt="new"> | Demexios | New York, United States | [Apply ↗](https://www.linkedin.com/jobs/view/4495256925/) |
+| **Content Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Facet | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4494776062/) |
+| **Staff Technical Marketing Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Okta | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4382521573/) |
+| **Senior Content Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | OLIVER / The Brandtech Group | London, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4478430763/) |
+| **Marketing Content Manager, Demand & Growth** <img src="./.github/assets/new.svg" height="16" alt="new"> | nimble solutions | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4494664396/) |
+| **Senior Content Marketing Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | British Council | England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4493413784/) |
+| **Content Marketing Manager, Outdoor** <img src="./.github/assets/new.svg" height="16" alt="new"> | Authority Brands | Atlanta, GA | [Apply ↗](https://www.linkedin.com/jobs/view/4483938416/) |
+| **Content Marketing Manager at VC backed Health & Wellness startups (£50-65k)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Jumpstart | London Area, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4494609524/) |
+| **Content Marketing Manager at VC backed Fintech startups (£50-65k)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Jumpstart | London Area, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4494600909/) |
+| **Global Social Content Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Mars | London, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4494735601/) |
+| **Senior Content Marketing Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | ReflexAI | Chicago, IL | [Apply ↗](https://www.linkedin.com/jobs/view/4465148546/) |
+| **Content Marketing & SEO Specialist** <img src="./.github/assets/new.svg" height="16" alt="new"> | selfpublishing.com | Austin, TX | [Apply ↗](https://www.linkedin.com/jobs/view/4494122761/) |
 | **DIGITAL CONTENT STRATEGIST** <img src="./.github/assets/new.svg" height="16" alt="new"> | MA Agriculture | London, UK | [Apply ↗](https://www.adzuna.co.uk/jobs/details/6018221196?utm_medium=api&utm_source=1aa7baa7) |
 | **Product Content Lead** <img src="./.github/assets/new.svg" height="16" alt="new"> | Spotlight | Victoria, Australia | [Apply ↗](https://www.adzuna.com.au/details/6017478543?utm_medium=api&utm_source=1aa7baa7) |
 | **Manager, Global Brand Integration** | Arcteryx.Com | North Vancouver, BC (Corporate) | [Apply ↗](https://jobs.lever.co/arcteryx.com/d53e2ea1-e9b1-4b07-bbab-c33ad0e81b25) |
@@ -217,12 +461,6 @@ Marketers who reach a technical audience: content, campaigns, lifecycle and grow
 | **Senior Manager, Global Brand Programs** | Arcteryx.Com | North Vancouver, BC (Corporate) | [Apply ↗](https://jobs.lever.co/arcteryx.com/64c82cff-277f-432b-b3ad-4c032306da71) |
 | **Senior B2B Content Marketing Manager, Global** | Adyen | Amsterdam | [Apply ↗](https://job-boards.greenhouse.io/adyen/jobs/7895373) |
 | **Director, Brand Marketing** | Mongodb | United States | [Apply ↗](https://www.mongodb.com/careers/job/?gh_jid=8304692) |
-
-<details>
-<summary><b>Show 76 more Developer Marketing roles</b></summary>
-
-| Role | Company | Location | |
-|:--|:--|:--|:-:|
 | **Head of Content Design, Conversion & Growth** | Ethoslife | Remote US | [Apply ↗](https://job-boards.greenhouse.io/ethoslife/jobs/8957561002) |
 | **Content Marketing Manager** | Buildkite | Remote | [Apply ↗](https://devtooljobs.com/marketing/content-marketing-manager-buildkite-72933120) |
 | **OpenRouter Developer Product Marketing Manager** | Stripe | SF, NYC, Seattle, Remote | [Apply ↗](https://stripe.com/jobs/search?gh_jid=8445145) |
@@ -306,10 +544,27 @@ Marketers who reach a technical audience: content, campaigns, lifecycle and grow
 ## Product Marketing
 
 Positioning, messaging and launch roles that connect a product to its market and its buyers.<br>
-<sub><b>180</b> open · <b>14</b> new since the last run · <a href="#browse-by-role">back to top ↑</a></sub>
+<sub><b>191</b> open · <b>25</b> new since the last run · <a href="#browse-by-role">back to top ↑</a></sub>
 
 | Role | Company | Location | |
 |:--|:--|:--|:-:|
+| **Technical Product Marketing Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Profound | New York, NY | [Apply ↗](https://www.linkedin.com/jobs/view/4498312889/) |
+| **Senior Technical Product Marketing Manager, AI Gateway** <img src="./.github/assets/new.svg" height="16" alt="new"> | CData | Miami-Fort Lauderdale Area | [Apply ↗](https://www.linkedin.com/jobs/view/4499379697/) |
+| **Senior Technical Product Marketing Manager, Developer Products** <img src="./.github/assets/new.svg" height="16" alt="new"> | Spotify | New York, NY | [Apply ↗](https://www.linkedin.com/jobs/view/4497901479/) |
+| **Senior Technical Product Marketing Manager, Inference** <img src="./.github/assets/new.svg" height="16" alt="new"> | Verda | United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4500074106/) |
+| **Technical Product Marketing Manager - Infrastructure** <img src="./.github/assets/new.svg" height="16" alt="new"> | Lambda | 2 locations | [Apply ↗](https://www.linkedin.com/jobs/view/4499439588/) |
+| **Principal Technical Marketing Engineer - US - Remote** <img src="./.github/assets/new.svg" height="16" alt="new"> | Grafana Labs | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4483179914/) |
+| **Director of AI Technical Marketing and Developer Engagement** <img src="./.github/assets/new.svg" height="16" alt="new"> | Sonar | Silicon Valley, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4497054091/) |
+| **Technical Marketing Engineering Technical Leader** <img src="./.github/assets/new.svg" height="16" alt="new"> | Cisco | London, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4495802498/) |
+
+<details>
+<summary><b>Show 183 more Product Marketing roles</b></summary>
+
+| Role | Company | Location | |
+|:--|:--|:--|:-:|
+| **Technical Marketing Engineer** <img src="./.github/assets/new.svg" height="16" alt="new"> | Nutanix | Durham, NC | [Apply ↗](https://www.linkedin.com/jobs/view/4495271215/) |
+| **Director, Technical Product Marketing** <img src="./.github/assets/new.svg" height="16" alt="new"> | Salesforce | Atlanta, GA | [Apply ↗](https://www.linkedin.com/jobs/view/4494691927/) |
+| **Technical Marketing Engineer** <img src="./.github/assets/new.svg" height="16" alt="new"> | lowRISC CIC | Cambridge, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4494655560/) |
 | **GTM Growth Operations Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Avidbots | Canada | [Apply ↗](https://www.adzuna.ca/details/6018227455?utm_medium=api&utm_source=1aa7baa7) |
 | **Director of Product Marketing, AI Solutions & Industries** <img src="./.github/assets/new.svg" height="16" alt="new"> | Coreweave | New York, NY | [Apply ↗](https://coreweave.com/careers/job?4737907006&board=coreweave&gh_jid=4737907006) |
 | **GTM Data Lead** <img src="./.github/assets/new.svg" height="16" alt="new"> | ClickHouse | US Only | [Apply ↗](https://remoteOK.com/remote-jobs/remote-gtm-data-lead-clickhouse-1139375) |
@@ -318,12 +573,6 @@ Positioning, messaging and launch roles that connect a product to its market and
 | **Senior GTM Recruiter** <img src="./.github/assets/new.svg" height="16" alt="new"> | Intercom | New York, New York | [Apply ↗](https://job-boards.greenhouse.io/intercom/jobs/8434966) |
 | **Senior Product Marketing Manager, Solutions & Services** <img src="./.github/assets/new.svg" height="16" alt="new"> | Braze | Austin | [Apply ↗](https://job-boards.greenhouse.io/braze/jobs/8400574) |
 | **GTM Engineer, Customer Success** <img src="./.github/assets/new.svg" height="16" alt="new"> | Nooks | Remote | [Apply ↗](https://weworkremotely.com/remote-jobs/nooks-gtm-engineer-customer-success?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs) |
-
-<details>
-<summary><b>Show 172 more Product Marketing roles</b></summary>
-
-| Role | Company | Location | |
-|:--|:--|:--|:-:|
 | **Senior Credit Risk Analyst** <img src="./.github/assets/new.svg" height="16" alt="new"> | mewssystems | — | [Apply ↗](https://www.arbeitnow.com/jobs/companies/mewssystems/senior-credit-risk-analyst-312910) |
 | **GTM Tech Lead - AI** <img src="./.github/assets/new.svg" height="16" alt="new"> | Rubrik | — | [Apply ↗](https://www.arbeitnow.com/jobs/companies/rubrik/gtm-tech-lead-ai-munich-256699) |
 | **Account Manager, SMB** <img src="./.github/assets/new.svg" height="16" alt="new"> | Sitemate | — | [Apply ↗](https://www.arbeitnow.co.uk/jobs/companies/sitemate/account-manager-smb-london-425920) |
@@ -503,24 +752,26 @@ Positioning, messaging and launch roles that connect a product to its market and
 ## Growth & Demand Generation
 
 Roles that own acquisition, demand generation and pipeline, from growth leads to directors.<br>
-<sub><b>60</b> open · <b>7</b> new since the last run · <a href="#browse-by-role">back to top ↑</a></sub>
+<sub><b>62</b> open · <b>9</b> new since the last run · <a href="#browse-by-role">back to top ↑</a></sub>
 
 | Role | Company | Location | |
 |:--|:--|:--|:-:|
+| **Senior Growth Manager, SEO/AEO & CRO** <img src="./.github/assets/new.svg" height="16" alt="new"> | Ladders | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4498725480/) |
+| **SEO and Organic Growth Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Lookers Motor Group Limited | Manchester, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4497445993/) |
 | **Performance Marketing Specialist- Ceres Life Global Support Centre** <img src="./.github/assets/new.svg" height="16" alt="new"> | Cotton On Group | Geelong Region, Victoria | [Apply ↗](https://www.adzuna.com.au/details/6017801409?utm_medium=api&utm_source=1aa7baa7) |
 | **Lead Growth Analyst** <img src="./.github/assets/new.svg" height="16" alt="new"> | Harnham - Data & Analytics Recruitment | Manchester, Greater Manchester | [Apply ↗](https://www.adzuna.co.uk/jobs/details/6018277530?utm_medium=api&utm_source=1aa7baa7) |
 | **Growth Marketing Director (London)** <img src="./.github/assets/new.svg" height="16" alt="new"> | myPOS | London, UK | [Apply ↗](https://www.adzuna.co.uk/jobs/details/6018221092?utm_medium=api&utm_source=1aa7baa7) |
 | **Senior Performance Marketing Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Fivetran | New York, US | [Apply ↗](https://www.adzuna.com/details/6018311485?utm_medium=api&utm_source=1aa7baa7) |
 | **Growth Lead, Korea** <img src="./.github/assets/new.svg" height="16" alt="new"> | OpenAI | Remote | [Apply ↗](https://devtooljobs.com/marketing/growth-lead-korea-openai-42032978) |
 | **Lifecycle Marketing Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Fivetran | Denver, Colorado, United States, AMER | [Apply ↗](https://www.fivetran.com/careers/job?gh_jid=8075947003) |
-| **Performance Marketing Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Kraken | — | [Apply ↗](https://www.arbeitnow.co.uk/jobs/companies/kraken/performance-marketing-manager-london-477617) |
-| **Growth Marketing Manager** | Altaml | Edmonton | [Apply ↗](https://jobs.lever.co/altaml/1028fdae-7be3-4258-a401-6c4ec0334b1e) |
 
 <details>
-<summary><b>Show 52 more Growth & Demand Generation roles</b></summary>
+<summary><b>Show 54 more Growth & Demand Generation roles</b></summary>
 
 | Role | Company | Location | |
 |:--|:--|:--|:-:|
+| **Performance Marketing Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Kraken | — | [Apply ↗](https://www.arbeitnow.co.uk/jobs/companies/kraken/performance-marketing-manager-london-477617) |
+| **Growth Marketing Manager** | Altaml | Edmonton | [Apply ↗](https://jobs.lever.co/altaml/1028fdae-7be3-4258-a401-6c4ec0334b1e) |
 | **Strategic Growth Lead, Partnerships** | Baselane | New York City | [Apply ↗](https://jobs.lever.co/baselane/e85a0d18-aa17-4ddd-b7c2-b3e4aaa388ba) |
 | **CRM Growth Marketing Manager** | Amarbank | Jakarta | [Apply ↗](https://jobs.lever.co/amarbank/2b4895d2-ec2f-44db-9140-d7662d733b21) |
 | **Demand Generation Manager** | Artera 2 | Santa Barbara, California | [Apply ↗](https://jobs.lever.co/artera-2/e67156f3-5d47-4470-9040-bc34896f71bd) |
@@ -580,24 +831,27 @@ Roles that own acquisition, demand generation and pipeline, from growth leads to
 ## Marketing Leadership
 
 Senior leadership that runs the marketing function: VP, CMO, director and head-of roles.<br>
-<sub><b>25</b> open · <b>2</b> new since the last run · <a href="#browse-by-role">back to top ↑</a></sub>
+<sub><b>28</b> open · <b>5</b> new since the last run · <a href="#browse-by-role">back to top ↑</a></sub>
 
 | Role | Company | Location | |
 |:--|:--|:--|:-:|
+| **SEO & AEO Marketing Lead** <img src="./.github/assets/new.svg" height="16" alt="new"> | Mirage | New York City Metropolitan Area | [Apply ↗](https://www.linkedin.com/jobs/view/4496956074/) |
+| **Associate Marketing Director - Search & Discoverability Lead (SEO/AEO/GEO)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Moody's Corporation | London, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4497225822/) |
+| **Jr. SEO Executive / Digital Marketing Executive (For Kolkata Office)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Promotize | Salt Lake City Metropolitan Area | [Apply ↗](https://www.linkedin.com/jobs/view/4493814617/) |
 | **Deputy Head of Marketing** <img src="./.github/assets/new.svg" height="16" alt="new"> | Crown Commercial Service | UK | [Apply ↗](https://www.adzuna.co.uk/jobs/details/6018221198?utm_medium=api&utm_source=1aa7baa7) |
 | **Industry Marketing Lead, Retail & eCommerce** <img src="./.github/assets/new.svg" height="16" alt="new"> | Braze | Austin | [Apply ↗](https://job-boards.greenhouse.io/braze/jobs/8325175) |
 | **Marketing Lead - US** | Airalo | New York City | [Apply ↗](https://jobs.lever.co/airalo/d46c7617-7efe-43af-a15f-eb9ef8483917) |
 | **SVP, Brand Strategy** | Avalerehealth | Remote (US) | [Apply ↗](https://jobs.lever.co/avalerehealth/48e22258-1145-4daf-9012-ef88ca6f0cb4) |
 | **VP, Brand Strategy** | Avalerehealth | Remote (US) | [Apply ↗](https://jobs.lever.co/avalerehealth/222ce880-69e6-45d2-ad59-ba91a31c2b2c) |
-| **Marketing Lead, Startup & Venture Marketing - Israel** | Mongodb | Israel; Tel Aviv | [Apply ↗](https://www.mongodb.com/careers/job/?gh_jid=8415811) |
-| **Startup Acquisition Marketing Lead** | Mongodb | United States | [Apply ↗](https://www.mongodb.com/careers/job/?gh_jid=8367100) |
-| **Startup and Venture Marketing Lead (EMEA)** | Mongodb | Dublin, Ireland; Great Britain; Ireland… | [Apply ↗](https://www.mongodb.com/careers/job/?gh_jid=8367108) |
 
 <details>
-<summary><b>Show 17 more Marketing Leadership roles</b></summary>
+<summary><b>Show 20 more Marketing Leadership roles</b></summary>
 
 | Role | Company | Location | |
 |:--|:--|:--|:-:|
+| **Marketing Lead, Startup & Venture Marketing - Israel** | Mongodb | Israel; Tel Aviv | [Apply ↗](https://www.mongodb.com/careers/job/?gh_jid=8415811) |
+| **Startup Acquisition Marketing Lead** | Mongodb | United States | [Apply ↗](https://www.mongodb.com/careers/job/?gh_jid=8367100) |
+| **Startup and Venture Marketing Lead (EMEA)** | Mongodb | Dublin, Ireland; Great Britain; Ireland… | [Apply ↗](https://www.mongodb.com/careers/job/?gh_jid=8367108) |
 | **Head of Marketing, ANZ** | Databricks | Melbourne, Australia; Sydney, Australia | [Apply ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8973050002) |
 | **Head of Marketing, Korea** | Databricks | Seoul, South Korea | [Apply ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8973048002) |
 | **Head of Marketing - Japan** | Databricks | Tokyo, Japan | [Apply ↗](https://databricks.com/company/careers/open-positions/job?gh_jid=8493722002) |
@@ -622,24 +876,29 @@ Senior leadership that runs the marketing function: VP, CMO, director and head-o
 ## Community
 
 Roles that build and run developer and user communities: forums, Discord and Slack, events and open-source programs.<br>
-<sub><b>25</b> open · <b>9</b> new since the last run · <a href="#browse-by-role">back to top ↑</a></sub>
+<sub><b>30</b> open · <b>14</b> new since the last run · <a href="#browse-by-role">back to top ↑</a></sub>
 
 | Role | Company | Location | |
 |:--|:--|:--|:-:|
+| **Community Manager - Open Source** <img src="./.github/assets/new.svg" height="16" alt="new"> | Akuity | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4417007757/) |
+| **Developer & GitHub Sales, Technical Enablement and Community Lead** <img src="./.github/assets/new.svg" height="16" alt="new"> | Microsoft | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4500003313/) |
+| **Community Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Haystack | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4497762843/) |
+| **Community Lead** <img src="./.github/assets/new.svg" height="16" alt="new"> | Huntress | United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4496536861/) |
+| **Community Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | TransitionZero | London Area, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4481219101/) |
 | **Senior Community Manager - Orange County** <img src="./.github/assets/new.svg" height="16" alt="new"> | Actionlife | Irvine, CA | [Apply ↗](https://jobs.lever.co/actionlife/cb63f2a4-ef6b-4d45-bce3-d7eb17bc49ee) |
 | **Senior HOA Community Manager - North Dallas, TX** <img src="./.github/assets/new.svg" height="16" alt="new"> | Actionlife | Dallas, TX | [Apply ↗](https://jobs.lever.co/actionlife/e992e43a-ac1e-4bc2-90c5-a52390cd0a17) |
 | **Senior HOA Community Manager - Austin, TX** <img src="./.github/assets/new.svg" height="16" alt="new"> | Actionlife | Austin, TX | [Apply ↗](https://jobs.lever.co/actionlife/1dca6392-e549-4413-90f3-538b05bffe0e) |
+
+<details>
+<summary><b>Show 22 more Community roles</b></summary>
+
+| Role | Company | Location | |
+|:--|:--|:--|:-:|
 | **Join Our Team! Community Manager - Orange County** <img src="./.github/assets/new.svg" height="16" alt="new"> | Actionlife | Irvine, CA | [Apply ↗](https://jobs.lever.co/actionlife/5027292c-7604-4198-b473-7db21a9167df) |
 | **Join Our Team! HOA Community Manager - Texas** <img src="./.github/assets/new.svg" height="16" alt="new"> | Actionlife | Austin, TX | [Apply ↗](https://jobs.lever.co/actionlife/d67ef2e5-18ea-4a73-a953-a3724271c2c1) |
 | **Community Manager (HOA) / Opportunities Throughout California** <img src="./.github/assets/new.svg" height="16" alt="new"> | Actionlife | Los Angeles, CA | [Apply ↗](https://jobs.lever.co/actionlife/d2b8fb8a-c25a-4e61-9aae-d904164d151d) |
 | **Mid-Level Community Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Liganova Mash Ltd. | — | [Apply ↗](https://www.arbeitnow.co.uk/jobs/companies/liganova-mash-ltd/mid-level-community-manager-london-325721) |
 | **Open Source Community Advocate** <img src="./.github/assets/new.svg" height="16" alt="new"> | Metabase | — | [Apply ↗](https://www.devreljobs.com/jobs/open-source-community-advocate-metabase-1208) |
-
-<details>
-<summary><b>Show 17 more Community roles</b></summary>
-
-| Role | Company | Location | |
-|:--|:--|:--|:-:|
 | **Senior Community Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Webflow | — | [Apply ↗](https://www.devreljobs.com/jobs/senior-community-manager-webflow-1203) |
 | **Community Manager Paraguay (Project)** | Anotherco | Asunción | [Apply ↗](https://jobs.lever.co/anotherco/f47631e2-d887-4c53-bf3f-d7565add385b) |
 | **Community Manager Uruguay (Project)** | Anotherco | Montevideo | [Apply ↗](https://jobs.lever.co/anotherco/d4bc5ab1-26e9-4f5c-8ffe-b7324a4f144b) |
@@ -674,10 +933,127 @@ Generalist marketers who cover content, demand gen and lifecycle in a single rol
 ## SEO / GEO / AEO
 
 Search, generative-engine (GEO) and answer-engine (AEO) optimization, focused on being found by search engines and AI assistants.<br>
-<sub><b>15</b> open · <b>3</b> new since the last run · <a href="#browse-by-role">back to top ↑</a></sub>
+<sub><b>126</b> open · <b>114</b> new since the last run · <a href="#browse-by-role">back to top ↑</a></sub>
 
 | Role | Company | Location | |
 |:--|:--|:--|:-:|
+| **SEO Assistant Manager – International & Financial Services** <img src="./.github/assets/new.svg" height="16" alt="new"> | Marks and Spencer | London, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4500690765/) |
+| **SEO Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | AllSaints | London Area, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4500682985/) |
+| **Content & SEO Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Vets Now | England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4498719512/) |
+| **SEO Specialist** <img src="./.github/assets/new.svg" height="16" alt="new"> | Robert Half | New York, NY | [Apply ↗](https://www.linkedin.com/jobs/view/4500835094/) |
+| **Senior SEO/GEO Lead** <img src="./.github/assets/new.svg" height="16" alt="new"> | My Mountain Mover | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4500640291/) |
+| **SEO Specialist** <img src="./.github/assets/new.svg" height="16" alt="new"> | Fonroche Lighting America | Coppell, TX | [Apply ↗](https://www.linkedin.com/jobs/view/4499619714/) |
+| **SEO Analyst / Senior SEO Analyst** <img src="./.github/assets/new.svg" height="16" alt="new"> | Apex Service Partners | Irving, TX | [Apply ↗](https://www.linkedin.com/jobs/view/4498324296/) |
+| **SEO Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Huzzle.com | Washington, DC | [Apply ↗](https://www.linkedin.com/jobs/view/4500458165/) |
+
+<details>
+<summary><b>Show 118 more SEO / GEO / AEO roles</b></summary>
+
+| Role | Company | Location | |
+|:--|:--|:--|:-:|
+| **SEO Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Talent | North Lincolnshire, England, United Kin… | [Apply ↗](https://www.linkedin.com/jobs/view/4497955850/) |
+| **SEO Strategist** <img src="./.github/assets/new.svg" height="16" alt="new"> | Disruptive Advertising | Pleasant Grove, AL | [Apply ↗](https://www.linkedin.com/jobs/view/4499312401/) |
+| **AI Search & SEO Specialist** <img src="./.github/assets/new.svg" height="16" alt="new"> | Utah Facial Plastics | Salt Lake City Metropolitan Area | [Apply ↗](https://www.linkedin.com/jobs/view/4499020705/) |
+| **Digital Marketing Manager – Website & SEO** <img src="./.github/assets/new.svg" height="16" alt="new"> | Coleman Automotive Group | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4499037703/) |
+| **Technical SEO Specialist** <img src="./.github/assets/new.svg" height="16" alt="new"> | AJ Bell | London, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4497468121/) |
+| **Organic Search Performance Executive** <img src="./.github/assets/new.svg" height="16" alt="new"> | Tribus | Greater Leeds Area | [Apply ↗](https://www.linkedin.com/jobs/view/4500001327/) |
+| **SEO & AEO Specialist** <img src="./.github/assets/new.svg" height="16" alt="new"> | Superworq | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4498404951/) |
+| **Enterprise Technical SEO/AEO Consultant** <img src="./.github/assets/new.svg" height="16" alt="new"> | Merj | London Area, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4499814475/) |
+| **SEO Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Robert Walters | Trafford Park, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4498605027/) |
+| **SEO/GEO Lead** <img src="./.github/assets/new.svg" height="16" alt="new"> | LeapXpert | Charlotte, NC | [Apply ↗](https://www.linkedin.com/jobs/view/4498610607/) |
+| **Head of SEO and AI Search** <img src="./.github/assets/new.svg" height="16" alt="new"> | International Workplace Group plc | London, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4499242847/) |
+| **SR SEO Analyst** <img src="./.github/assets/new.svg" height="16" alt="new"> | Apex Informatics | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4496433707/) |
+| **Search Engine Optimization (SEO) Specialist** <img src="./.github/assets/new.svg" height="16" alt="new"> | Torentify | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4498998408/) |
+| **SEO Marketing Manager [AQ-29890]** <img src="./.github/assets/new.svg" height="16" alt="new"> | Aquent | London, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4496409340/) |
+| **Senior SEO Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Netrolynx AI | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4496422056/) |
+| **Associate GEO and SEO Specialist** <img src="./.github/assets/new.svg" height="16" alt="new"> | MaintainX | 2 locations | [Apply ↗](https://www.linkedin.com/jobs/view/4481987127/) |
+| **Senior SEO & GEO Consultant** <img src="./.github/assets/new.svg" height="16" alt="new"> | ECCO Select | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4497847107/) |
+| **SEO Specialist — Entry-Level (Remote)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Torentify | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4498927327/) |
+| **SEO & Website Executive** <img src="./.github/assets/new.svg" height="16" alt="new"> | Monzo | London, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4497354217/) |
+| **GEO Business Director** <img src="./.github/assets/new.svg" height="16" alt="new"> | Starcom | London, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4497325058/) |
+| **Senior SEO Specialist** <img src="./.github/assets/new.svg" height="16" alt="new"> | HostPapa | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4495722860/) |
+| **SEO Specialist (German speaking)** <img src="./.github/assets/new.svg" height="16" alt="new"> | StoneX Group Inc. | London, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4498192119/) |
+| **SEO & AI Search Senior Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Hibu | 3 locations | [Apply ↗](https://www.linkedin.com/jobs/view/4498206021/) |
+| **GEO Researcher** <img src="./.github/assets/new.svg" height="16" alt="new"> | Obsero | United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4498136370/) |
+| **Website & SEO Executive** <img src="./.github/assets/new.svg" height="16" alt="new"> | Phaidon International | City Of London, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4495478469/) |
+| **SEO Manager, North America** <img src="./.github/assets/new.svg" height="16" alt="new"> | SharkNinja | Needham, MA | [Apply ↗](https://www.linkedin.com/jobs/view/4498143423/) |
+| **Head of Organic Growth (SEO - AEO)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Ladders | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4495484341/) |
+| **Associate Director, SEO + AEO** <img src="./.github/assets/new.svg" height="16" alt="new"> | VaynerMedia | New York, NY | [Apply ↗](https://www.linkedin.com/jobs/view/4497840681/) |
+| **Digital Content & Search Specialist** <img src="./.github/assets/new.svg" height="16" alt="new"> | Relevant Solutions | Houston, TX | [Apply ↗](https://www.linkedin.com/jobs/view/4486487129/) |
+| **SEO MANAGER, NORTH AMERICA** <img src="./.github/assets/new.svg" height="16" alt="new"> | SharkNinja France | Needham, MA | [Apply ↗](https://www.linkedin.com/jobs/view/4497867078/) |
+| **Content and SEO Senior Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Nationwide Building Society | London Area, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4497612483/) |
+| **SEO Senior Strategist** <img src="./.github/assets/new.svg" height="16" alt="new"> | Tinuiti | New York, NY | [Apply ↗](https://www.linkedin.com/jobs/view/4497811046/) |
+| **SEO & AIO Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Torentify | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4497692139/) |
+| **SEO Lead** <img src="./.github/assets/new.svg" height="16" alt="new"> | Central Employment | Newcastle Upon Tyne, England, United Ki… | [Apply ↗](https://www.linkedin.com/jobs/view/4497641096/) |
+| **Senior Technical SEO Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | ThePlaceToBe | Leeds, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4497618236/) |
+| **SEO & AI Search Lead** <img src="./.github/assets/new.svg" height="16" alt="new"> | Venn® | New York, NY | [Apply ↗](https://www.linkedin.com/jobs/view/4496666901/) |
+| **Organic Growth Specialist** <img src="./.github/assets/new.svg" height="16" alt="new"> | TrueContext | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4491575656/) |
+| **SEO Marketing Specialist** <img src="./.github/assets/new.svg" height="16" alt="new"> | SERVPRO | Gallatin, TN | [Apply ↗](https://www.linkedin.com/jobs/view/4496656596/) |
+| **SEO Specialist** <img src="./.github/assets/new.svg" height="16" alt="new"> | Netrolynx AI | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4494880810/) |
+| **Head of SEO & AEO** <img src="./.github/assets/new.svg" height="16" alt="new"> | Rank Prompt | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4496247757/) |
+| **SEO / GEO Specialist** <img src="./.github/assets/new.svg" height="16" alt="new"> | P11 | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4496665022/) |
+| **SEO Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Synthesia | London, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4426086047/) |
+| **SEO Technical Analyst** <img src="./.github/assets/new.svg" height="16" alt="new"> | ROI Revolution, Inc. | Raleigh, NC | [Apply ↗](https://www.linkedin.com/jobs/view/4488049752/) |
+| **SEO Analyst** <img src="./.github/assets/new.svg" height="16" alt="new"> | Terakeet | Charlotte, NC | [Apply ↗](https://www.linkedin.com/jobs/view/4481245339/) |
+| **Sr SEO & GEO Specialist** <img src="./.github/assets/new.svg" height="16" alt="new"> | At Home Group Inc. | Coppell, TX | [Apply ↗](https://www.linkedin.com/jobs/view/4489167713/) |
+| **SEO Senior Executive** <img src="./.github/assets/new.svg" height="16" alt="new"> | Hearts & Science | 2 locations | [Apply ↗](https://www.linkedin.com/jobs/view/4496282898/) |
+| **SEO Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Wren Kitchens | Barton-Upon-Humber, England, United Kin… | [Apply ↗](https://www.linkedin.com/jobs/view/4488886987/) |
+| **SEO and Content Executive** <img src="./.github/assets/new.svg" height="16" alt="new"> | Mark Bates Ltd | Grantham, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4496707429/) |
+| **SEO Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Joma Jewellery & Katie Loxton | Banbury, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4496746475/) |
+| **SEO Strategist** <img src="./.github/assets/new.svg" height="16" alt="new"> | The Right One | Manchester, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4496599796/) |
+| **SEO & AEO Specialist** <img src="./.github/assets/new.svg" height="16" alt="new"> | SalaryGuide | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4496710323/) |
+| **[Remote] Technical SEO Lead (SEO execution focused, WordPress req.)** <img src="./.github/assets/new.svg" height="16" alt="new"> | TalentHop | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4494818872/) |
+| **Director, SEO** <img src="./.github/assets/new.svg" height="16" alt="new"> | Hearts & Science | New York, NY | [Apply ↗](https://www.linkedin.com/jobs/view/4487932642/) |
+| **eCommerce SEO Specialist** <img src="./.github/assets/new.svg" height="16" alt="new"> | Staples | Framingham, MA | [Apply ↗](https://www.linkedin.com/jobs/view/4496523566/) |
+| **AI and SEO Search Specialist** <img src="./.github/assets/new.svg" height="16" alt="new"> | Robert Half | Atlanta Metropolitan Area | [Apply ↗](https://www.linkedin.com/jobs/view/4496225269/) |
+| **Sr. SEO Lead** <img src="./.github/assets/new.svg" height="16" alt="new"> | TalentHop | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4494599408/) |
+| **Head of Organic Growth (SEO - AEO)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Rula | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4496232644/) |
+| **SEO Business Director** <img src="./.github/assets/new.svg" height="16" alt="new"> | Starcom | London, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4495988672/) |
+| **Content & SEO Specialist** <img src="./.github/assets/new.svg" height="16" alt="new"> | Eduient | Tallahassee, FL | [Apply ↗](https://www.linkedin.com/jobs/view/4496506371/) |
+| **Head of SEO** <img src="./.github/assets/new.svg" height="16" alt="new"> | 1st Formations | London, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4460731708/) |
+| **SEO Director** <img src="./.github/assets/new.svg" height="16" alt="new"> | Jellyfish | Reigate, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4449672809/) |
+| **SEO/AEO Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Support Pets | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4494645775/) |
+| **Founding Local SEO Strategist** <img src="./.github/assets/new.svg" height="16" alt="new"> | Bloomview Growth | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4495315203/) |
+| **Head of SEO and AEO** <img src="./.github/assets/new.svg" height="16" alt="new"> | Perk | 2 locations | [Apply ↗](https://www.linkedin.com/jobs/view/4493886775/) |
+| **SEO Copywriter** <img src="./.github/assets/new.svg" height="16" alt="new"> | TipTopJob | West Yorkshire, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4495823107/) |
+| **GEO & SEO Strategist (Remote US)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Directive | 2 locations | [Apply ↗](https://www.linkedin.com/jobs/view/4488013783/) |
+| **AEO & SEO Strategist (Remote US)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Directive | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4488024151/) |
+| **Senior SEO Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Spotlight Sports Group | London, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4495816015/) |
+| **SEO / GEO Search Strategist – 2026 Best Use of AI in Search** <img src="./.github/assets/new.svg" height="16" alt="new"> | Distinctly | London Area, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4495812362/) |
+| **SEO / GEO Search Strategist – 2026 Best Use of AI in Search – 20415** <img src="./.github/assets/new.svg" height="16" alt="new"> | RR | London, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4495508911/) |
+| **SEO Specialist UK** <img src="./.github/assets/new.svg" height="16" alt="new"> | Aptean | United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4495596406/) |
+| **SEO & AEO** <img src="./.github/assets/new.svg" height="16" alt="new"> | Cognition | San Francisco, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4469364514/) |
+| **International SEO/AEO Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | BetterHelp | San Jose, CA | [Apply ↗](https://www.linkedin.com/jobs/view/4442235117/) |
+| **Product Manager, eCommerce Search Engine Optimization SEO** <img src="./.github/assets/new.svg" height="16" alt="new"> | Staples | Framingham, MA | [Apply ↗](https://www.linkedin.com/jobs/view/4488022955/) |
+| **Digital Content & SEO Specialist** <img src="./.github/assets/new.svg" height="16" alt="new"> | Waters Corporation | New Castle, DE | [Apply ↗](https://www.linkedin.com/jobs/view/4493937007/) |
+| **Analyst, Commerce SEO** <img src="./.github/assets/new.svg" height="16" alt="new"> | Condé Nast | New York, NY | [Apply ↗](https://www.linkedin.com/jobs/view/4478446853/) |
+| **Seo Specialist And Content Writer** <img src="./.github/assets/new.svg" height="16" alt="new"> | iVexa RCM | Dover, DE | [Apply ↗](https://www.linkedin.com/jobs/view/4495024788/) |
+| **SEO Marketing Specialist** <img src="./.github/assets/new.svg" height="16" alt="new"> | Furniture Village | Slough, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4493823969/) |
+| **SEO Executive - Beauty Brands** <img src="./.github/assets/new.svg" height="16" alt="new"> | THG | Altrincham, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4487260342/) |
+| **SEO Senior Specialist** <img src="./.github/assets/new.svg" height="16" alt="new"> | Tinuiti | New York, NY | [Apply ↗](https://www.linkedin.com/jobs/view/4409539060/) |
+| **Senior Strategist, SEO Content** <img src="./.github/assets/new.svg" height="16" alt="new"> | Macy's | New York, NY | [Apply ↗](https://www.linkedin.com/jobs/view/4446533025/) |
+| **Senior SEO Executive** <img src="./.github/assets/new.svg" height="16" alt="new"> | Nextech Group Limited | Birmingham, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4495298213/) |
+| **SEO Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Lyca Mobile UK | Newark, NJ | [Apply ↗](https://www.linkedin.com/jobs/view/4493459231/) |
+| **Manager, AI & Organic Search (SEO/AEO/GEO)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Victoria’s Secret & Co. | Reynoldsburg, OH | [Apply ↗](https://www.linkedin.com/jobs/view/4487543438/) |
+| **Senior SEO & eCommerce Specialist** <img src="./.github/assets/new.svg" height="16" alt="new"> | StubHub International | London Area, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4495277764/) |
+| **SEO Strategist** <img src="./.github/assets/new.svg" height="16" alt="new"> | Nextech Group Limited | London Area, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4495285077/) |
+| **SEO Content Specialist** <img src="./.github/assets/new.svg" height="16" alt="new"> | Sotheby's | New York, United States | [Apply ↗](https://www.linkedin.com/jobs/view/4487004919/) |
+| **Technical SEO & Tracking Specialist (Ecommerce Focused)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Searchflex | United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4494780766/) |
+| **SEO / GEO Search Strategist – AI Search & Organic Growth - Award-Winning Agency – 20415** <img src="./.github/assets/new.svg" height="16" alt="new"> | RR | London, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4494670431/) |
+| **SEO Strategy Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Starcom | London, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4494959728/) |
+| **Organic SEO and Web Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Torentify | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4494688836/) |
+| **SEO / GEO Search Strategist – AI Search & Organic Growth** <img src="./.github/assets/new.svg" height="16" alt="new"> | Distinctly | London Area, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4494638946/) |
+| **Junior SEO/AEO Specialist** <img src="./.github/assets/new.svg" height="16" alt="new"> | Intellibright | Austin, TX | [Apply ↗](https://www.linkedin.com/jobs/view/4495203109/) |
+| **Senior SEO Executive** <img src="./.github/assets/new.svg" height="16" alt="new"> | PrettyLittleThing.com | Manchester, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4486064311/) |
+| **Head of Organic Acquisition (SEO)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Dignity Group | Maidenhead, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4486217991/) |
+| **AI SEO Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Previsible | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4494918557/) |
+| **SEO Content Specialist** <img src="./.github/assets/new.svg" height="16" alt="new"> | Cushman & Wakefield | London, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4486897119/) |
+| **Senior Lead - SEO and AI Search** <img src="./.github/assets/new.svg" height="16" alt="new"> | Boost Mobile | Littleton, CO | [Apply ↗](https://www.linkedin.com/jobs/view/4465175752/) |
+| **SEO Specialist** <img src="./.github/assets/new.svg" height="16" alt="new"> | Generac | Waukesha, WI | [Apply ↗](https://www.linkedin.com/jobs/view/4493419106/) |
+| **SFCC Expert with SEO/GEO** <img src="./.github/assets/new.svg" height="16" alt="new"> | Global Martech Organization | United States | [Apply ↗](https://www.linkedin.com/jobs/view/4494786486/) |
+| **Sr. SEO/AEO Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | Gong | 2 locations | [Apply ↗](https://www.linkedin.com/jobs/view/4494479977/) |
+| **Director of SEO, GEO & AEO** <img src="./.github/assets/new.svg" height="16" alt="new"> | Inspira Education | New York, NY | [Apply ↗](https://www.linkedin.com/jobs/view/4494182258/) |
+| **SEO Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | TenTerms | Southampton, England, United Kingdom | [Apply ↗](https://www.linkedin.com/jobs/view/4494121354/) |
 | **SEO & AI Search Specialist, B2B (Client-Facing)** <img src="./.github/assets/new.svg" height="16" alt="new"> | Howell Studios | Webster, NY | [Apply ↗](https://www.linkedin.com/jobs/view/4504954951/) |
 | **Paid Search and SEO Manager** <img src="./.github/assets/new.svg" height="16" alt="new"> | You Garden Ltd | UK | [Apply ↗](https://www.adzuna.co.uk/jobs/details/6018221421?utm_medium=api&utm_source=1aa7baa7) |
 | **SEO & GEO Manager (m/w/d) – Local Search & KI-Sichtbarkeit** <img src="./.github/assets/new.svg" height="16" alt="new"> | pdm solutions GmbH | — | [Apply ↗](https://www.arbeitnow.com/jobs/companies/pdm-solutions-gmbh/seo-geo-manager-local-search-ki-sichtbarkeit-munich-347047) |
@@ -687,12 +1063,6 @@ Search, generative-engine (GEO) and answer-engine (AEO) optimization, focused on
 | **Senior SEO & AEO Manager** | Babylist | United States | [Apply ↗](https://www.linkedin.com/jobs/search/?keywords=Senior+SEO+%26+AEO+Manager+Babylist&f_TPR=r604800) |
 | **Head of Sales & Business Development — AEO** | Bloomreach | United States | [Apply ↗](https://job-boards.greenhouse.io/bloomreach/jobs/8393943) |
 | **AEO/SEO Lead** | Profound | — | [Apply ↗](https://jobs.superpath.co) |
-
-<details>
-<summary><b>Show 6 more SEO / GEO / AEO roles</b></summary>
-
-| Role | Company | Location | |
-|:--|:--|:--|:-:|
 | **SEO & GEO Manager** | Tidio | — | [Apply ↗](https://jobs.superpath.co) |
 | **AI Search & Discovery Lead (SEO/GEO)** | Tangem | — | [Apply ↗](https://jobs.superpath.co) |
 | **Manager, AEO & GEO Strategy** | Knotch | — | [Apply ↗](https://jobs.superpath.co) |
