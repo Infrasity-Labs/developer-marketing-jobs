@@ -162,6 +162,7 @@ SOURCES_TABLE = """<details>
 |:--|:--|
 | **ATS platforms (5)** | [Greenhouse](https://www.greenhouse.com) · [Lever](https://www.lever.co) · [Ashby](https://www.ashbyhq.com) · [Workable](https://www.workable.com) · [Y Combinator](https://www.ycombinator.com/jobs) |
 | **Job boards (14)** | RemoteOK · Remotive · Adzuna · Arbeitnow · Jobicy · Himalayas · We Work Remotely · The Muse · DevRelJobs · DevRelJob · TheMinCave · DevToolJobs · ExitFive · Superpath |
+| **Optional US feed** | The [Jobs API](https://thejobsapi.com/) (when configured) |
 | **Hand-curated** | Roles from LinkedIn and elsewhere, added in [`manual_jobs.json`](./manual_jobs.json) |
 
 Links go to the company's own posting wherever one exists, not a reposted copy.
